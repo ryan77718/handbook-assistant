@@ -1,0 +1,9 @@
+# The handbook text is downloaded on this PC, not kept in the repo (see CLAUDE.md).
+data/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Raw per-question model output from scorecard runs (the summary and miss log are kept).
+results/**/raw/
+.taste-skill/

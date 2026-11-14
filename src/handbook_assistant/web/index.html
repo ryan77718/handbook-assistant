@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask the handbook · Handbook Assistant</title>
+  <link rel="preload" href="/static/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/app.css">
+  <link rel="stylesheet" href="/static/chat.css">
+  <link rel="icon" href="/static/mark.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="topbar">
+    <div class="column">
+      <a class="brand" href="/" aria-label="Handbook Assistant, home">
+        <svg viewBox="0 0 18 22" aria-hidden="true"><path d="M1.75 1.75h9.5l5 5v13.5H1.75z" fill="none" stroke="#0a0a0a" stroke-width="1.5" stroke-linejoin="round"/><path d="M11.25 1.75v5h5" fill="none" stroke="#0a0a0a" stroke-width="1.5" stroke-linejoin="round"/><path d="M4.75 11h8.5" stroke="#1d5fbf" stroke-width="2.5" stroke-linecap="round"/><path d="M4.75 15.25h6" stroke="#0a0a0a" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>Handbook Assistant</span>
+      </a>
+      <nav class="nav" aria-label="Screens">
+        <a href="/" aria-current="page">Ask</a>
+        <a href="/scorecard">Scorecard</a>
+      </nav>
+      <div class="right">
+        <span class="stamp" id="handbook-stamp">GitLab handbook</span>
+        <span class="model-state" id="model-state"><span class="dot"></span><span id="model-label">Checking model</span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="column">
+    <div class="title-row">
+      <div>
+        <h1>Ask the handbook</h1>
+        <p class="sub" id="scope-line">Employee sections of the GitLab handbook: expenses, travel, time off, benefits, pay, joining and leaving.</p>
+      </div>
+    </div>
+
+    <form class="composer" id="composer" autocomplete="off">
+      <label class="visually-hidden" for="question">Your question</label>
+      <input class="input" id="question" name="question" maxlength="500" placeholder="For example: how do I expense a flight?" required>
+      <button class="btn primary" type="submit" id="ask-btn">Ask</button>
+    </form>
+
+    <div class="grid chat-grid">
+      <div class="main-col stack">
+      <section class="panel answer" id="answer" aria-live="polite" aria-labelledby="answer-heading">
+        <!-- filled by chat.js; this is the no-script fallback -->
+        <h2 id="answer-heading">What it covers</h2>
+        <p class="empty-line">This page needs JavaScript to send questions to the local server.</p>
+      </section>
+
+      <section class="panel history" id="history" hidden aria-labelledby="history-heading">
+        <header>
+          <h2 id="history-heading">Earlier questions</h2>
+          <button class="text-btn meta" type="button" id="clear-history">Clear</button>
+        </header>
+        <ul class="history-list" id="history-list"></ul>
+      </section>
+      </div>
+
+      <aside class="side stack" aria-label="Evidence">
+        <section class="panel" id="passages" aria-labelledby="passages-heading">
+          <header><h2 id="passages-heading">This copy of the handbook</h2></header>
+          <dl class="kv" id="about-kv"></dl>
+        </section>
+        <section class="panel" id="timing" hidden aria-labelledby="timing-heading">
+          <header><h2 id="timing-heading">This answer</h2></header>
+          <dl class="kv" id="timing-kv"></dl>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="column site-foot">
+    <p>Answers are drawn from the <a href="https://handbook.gitlab.com/handbook/">GitLab handbook</a> (© GitLab, CC BY-SA 4.0). This is an independent portfolio project, not a GitLab product. Always check the linked section before acting on an answer.</p>
+  </footer>
+
+  <script src="/static/chat.js" defer></script>
+</body>
+</html>

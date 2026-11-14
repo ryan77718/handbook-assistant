@@ -1,0 +1,33 @@
+[project]
+name = "handbook-assistant"
+version = "0.1.0"
+description = "Answers employee questions from the GitLab handbook with page citations, plus a scorecard of how often it is right"
+requires-python = ">=3.12,<3.13"
+# No runtime dependencies on purpose: downloads, search, the chat page and the
+# local model calls all use Python's standard library.
+dependencies = []
+
+[project.scripts]
+handbook = "handbook_assistant.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<10",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv]
+# Release cooldown: nothing uploaded to PyPI after this date can enter the lock.
+# Brand-new releases are the usual way a hijacked package spreads, so move this
+# forward on purpose, never automatically.
+exclude-newer = "2026-10-29T00:00:00Z"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not live'"
+markers = [
+    "live: needs the internet or the local Ollama model; run with `uv run pytest -m live`",
+]

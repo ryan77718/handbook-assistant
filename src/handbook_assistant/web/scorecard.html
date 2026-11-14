@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scorecard · Handbook Assistant</title>
+  <link rel="preload" href="/static/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/app.css">
+  <link rel="stylesheet" href="/static/scorecard.css">
+  <link rel="icon" href="/static/mark.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="topbar">
+    <div class="column">
+      <a class="brand" href="/" aria-label="Handbook Assistant, home">
+        <svg viewBox="0 0 18 22" aria-hidden="true"><path d="M1.75 1.75h9.5l5 5v13.5H1.75z" fill="none" stroke="#0a0a0a" stroke-width="1.5" stroke-linejoin="round"/><path d="M11.25 1.75v5h5" fill="none" stroke="#0a0a0a" stroke-width="1.5" stroke-linejoin="round"/><path d="M4.75 11h8.5" stroke="#1d5fbf" stroke-width="2.5" stroke-linecap="round"/><path d="M4.75 15.25h6" stroke="#0a0a0a" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>Handbook Assistant</span>
+      </a>
+      <nav class="nav" aria-label="Screens">
+        <a href="/">Ask</a>
+        <a href="/scorecard" aria-current="page">Scorecard</a>
+      </nav>
+      <div class="right">
+        <span class="stamp" id="run-stamp"></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="column">
+    <div class="title-row">
+      <div>
+        <h1>Scorecard</h1>
+        <p class="sub" id="finding">Loading the latest run.</p>
+      </div>
+      <div class="run-pick" id="run-pick" hidden>
+        <label for="run-select" class="visually-hidden">Scorecard run</label>
+        <select class="input" id="run-select"></select>
+      </div>
+    </div>
+
+    <div id="card">
+      <section class="kpis" aria-label="Headline results">
+        <div class="kpi lead"><p class="kpi-label">Correct answers</p><p class="kpi-value"><span class="skeleton" style="width:96px;height:40px"></span></p><p class="kpi-sub">&nbsp;</p></div>
+        <div class="kpi"><p class="kpi-label">Cited the right page</p><p class="kpi-value"><span class="skeleton" style="width:80px;height:34px"></span></p><p class="kpi-sub">&nbsp;</p></div>
+        <div class="kpi"><p class="kpi-label">Said "Not in the handbook" when it should</p><p class="kpi-value"><span class="skeleton" style="width:80px;height:34px"></span></p><p class="kpi-sub">&nbsp;</p></div>
+        <div class="kpi"><p class="kpi-label">Confident wrong answers</p><p class="kpi-value"><span class="skeleton" style="width:40px;height:34px"></span></p><p class="kpi-sub">&nbsp;</p></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="column site-foot">
+    <p>Test questions and expected answers are checked by hand against the <a href="https://handbook.gitlab.com/handbook/">GitLab handbook</a> (© GitLab, CC BY-SA 4.0). Independent portfolio project, not a GitLab product.</p>
+  </footer>
+
+  <script src="/static/scorecard.js" defer></script>
+</body>
+</html>

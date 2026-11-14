@@ -1,0 +1,4516 @@
+{
+  "meta": {
+    "run_id": "2026-11-13-0937-v2-clearer-instructions",
+    "label": "v2-clearer-instructions",
+    "finished_at": "2026-11-13T15:17:42+00:00",
+    "model": "qwen3.5:4b",
+    "setup": "v2",
+    "setup_description": "Clearer instructions",
+    "top_k": 5,
+    "search": "keyword (BM25)",
+    "handbook_commit": "6817dff65d1178c1156152aed0d880fbe7236e32",
+    "questions_file": "eval\\questions.csv",
+    "answer_key": "b86fc4738de8",
+    "wall_minutes": 40.2,
+    "regraded_at": "2026-11-13T21:10:56+00:00",
+    "asked_again": [],
+    "dropped": []
+  },
+  "summary": {
+    "questions": 100,
+    "answerable": 81,
+    "not_covered": 19,
+    "correct": 59,
+    "correct_pct": 72.8,
+    "right_page": 66,
+    "right_page_pct": 81.5,
+    "search_found": 74,
+    "search_found_pct": 91.4,
+    "correct_refusals": 19,
+    "correct_refusals_pct": 100.0,
+    "wrongly_refused": 12,
+    "wrong_answers": 10,
+    "made_up": 0,
+    "confident_wrong": 10,
+    "errors": 0,
+    "outcomes": {
+      "correct": 59,
+      "wrong_answer": 10,
+      "wrongly_refused": 12,
+      "correct_refusal": 19
+    },
+    "by_topic": {
+      "Benefits": {
+        "questions": 12,
+        "correct": 8
+      },
+      "Conduct and policies": {
+        "questions": 18,
+        "correct": 14
+      },
+      "Expenses and travel": {
+        "questions": 19,
+        "correct": 13
+      },
+      "Joining and leaving": {
+        "questions": 7,
+        "correct": 5
+      },
+      "Moving and growing": {
+        "questions": 5,
+        "correct": 5
+      },
+      "Pay and incentives": {
+        "questions": 9,
+        "correct": 7
+      },
+      "Time off and leave": {
+        "questions": 11,
+        "correct": 7
+      }
+    },
+    "by_type": {
+      "answerable": {
+        "questions": 70,
+        "right": 52
+      },
+      "tricky": {
+        "questions": 11,
+        "right": 7
+      },
+      "not_covered": {
+        "questions": 19,
+        "right": 19
+      }
+    },
+    "median_seconds": 20.8,
+    "total_minutes": 40.2
+  },
+  "rows": [
+    {
+      "id": "Q001",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "What's the most I can spend per night on a hotel for a work trip?",
+      "expected_answer": "Hotel stays are reimbursable up to $300 USD (or local currency equivalent) per night, tax included, for a standard room. Navan's dynamic policy can allow somewhat more in expensive areas, but bookings more than 20% over it get flagged for manager review.",
+      "expected_pages": [
+        "finance/expenses.md"
+      ],
+      "status": "answered",
+      "answer": "You can spend up to $300 USD (or equivalent local currency) per night, inclusive of tax. This limit applies to standard rooms booked with a 7-day lead time.",
+      "cited_pages": [
+        "finance/expenses.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/expenses/#hotels"
+      ],
+      "retrieved_pages": [
+        "finance/travel/sponsored.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 25.1,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/travel/sponsored.md#6",
+        "finance/expenses.md#26",
+        "finance/expenses.md#27",
+        "finance/expenses.md#30",
+        "finance/expenses.md#31"
+      ],
+      "cited_ids": [
+        "finance/expenses.md#26"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q002",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "how much can I spend per person when I take a customer out to dinner?",
+      "expected_answer": "Meals with clients and partners are capped at $80 per person per meal. The most senior team member present should pay and submit it, and all participants must be listed.",
+      "expected_pages": [
+        "finance/expenses.md"
+      ],
+      "status": "answered",
+      "answer": "You can spend up to $80 per person per meal when taking a customer out to dinner. This limit applies to reimbursable meals with clients and partners, excluding government officials or representatives.",
+      "cited_pages": [
+        "finance/expenses.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/expenses/#meals-with-clients-and-partners"
+      ],
+      "retrieved_pages": [
+        "finance/travel/sponsored.md",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md",
+        "finance/expenses.md",
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "finance/travel/sponsored.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 30.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/travel/sponsored.md#3",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md#10",
+        "finance/expenses.md#65",
+        "people-group/general-onboarding/onboarding-buddies.md#5",
+        "finance/travel/sponsored.md#6"
+      ],
+      "cited_ids": [
+        "finance/expenses.md#65"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q003",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "I'm staying at a friend's place instead of a hotel on a business trip. Can I expense anything for that?",
+      "expected_answer": "Yes. If you stay with friends or family instead of a hotel or Airbnb, you can expense an appropriate host/hostess gift of up to $50.",
+      "expected_pages": [
+        "finance/expenses.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. You may expense up to $50 as an appropriate host/hostess gift.",
+      "cited_pages": [
+        "finance/expenses.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/expenses/#self-stay-incentive-policy"
+      ],
+      "retrieved_pages": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/travel/sponsored.md",
+        "finance/expenses.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 15.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/expenses.md#31",
+        "finance/expenses.md#30",
+        "finance/travel/sponsored.md#6",
+        "finance/expenses.md#28",
+        "finance/expenses.md#26"
+      ],
+      "cited_ids": [
+        "finance/expenses.md#31"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q004",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "I lost the receipt for something I bought for work. What do I do?",
+      "expected_answer": "Fill in a Missing Receipt Affidavit (make a copy of the template), save it as a PDF and attach it to the expense when you submit it in Navan.",
+      "expected_pages": [
+        "finance/expenses.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, complete a Missing Receipt Affidavit and attach it as a PDF to your expense submission.",
+      "cited_pages": [
+        "finance/expenses.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/expenses/#43-missing-receipt-affidavit"
+      ],
+      "retrieved_pages": [
+        "people-group/acceptable-use-policy.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md",
+        "finance/expenses.md",
+        "people-group/visas.md",
+        "total-rewards/benefits/parental-leave-toolkit.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 15.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/acceptable-use-policy.md#22",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md#13",
+        "finance/expenses.md#78",
+        "people-group/visas.md#48",
+        "total-rewards/benefits/parental-leave-toolkit.md#5"
+      ],
+      "cited_ids": [
+        "finance/expenses.md#78"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q005",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "How far ahead should I book an international flight?",
+      "expected_answer": "Ideally at least 21 days in advance for international flights (14 days for domestic). Navan automatically flags flights booked less than 14 days out as out of policy for manager approval.",
+      "expected_pages": [
+        "finance/expenses.md"
+      ],
+      "status": "answered",
+      "answer": "You can set price alerts to find cheaper fares when booking flights far in advance. However, for international flights booked less than 14 days in advance, Navan automatically flags the booking as out-of-policy and requires manager approval.",
+      "cited_pages": [
+        "finance/travel/sponsored.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/travel/sponsored/#flights-and-transportation-uber-or-car-rental"
+      ],
+      "retrieved_pages": [
+        "finance/travel/sponsored.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": false,
+      "missing_facts": [
+        "21 days"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 24.5,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/travel/sponsored.md#5",
+        "finance/expenses.md#19",
+        "finance/expenses.md#18",
+        "finance/expenses.md#15",
+        "finance/expenses.md#22"
+      ],
+      "cited_ids": [
+        "finance/travel/sponsored.md#5"
+      ],
+      "outcome": "wrong_answer",
+      "reason": "Answer is missing: 21 days"
+    },
+    {
+      "id": "Q006",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "A group of us went to dinner on a work trip and the restaurant won't split the bill. Who should pay?",
+      "expected_answer": "Normally everyone submits their own receipt, but if splitting isn't practical because of the group size, the most senior team member present pays the whole bill and submits it for reimbursement.",
+      "expected_pages": [
+        "finance/expenses.md"
+      ],
+      "status": "answered",
+      "answer": "The most senior Team Member present should pay the bill and submit for reimbursement if it is not practicable to separate billing due to group size.",
+      "cited_pages": [
+        "finance/expenses.md",
+        "finance/expenses.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/expenses/#traveling-team-events-and-meals",
+        "https://handbook.gitlab.com/handbook/finance/expenses/#meals-company-provided-while-traveling"
+      ],
+      "retrieved_pages": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 17.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/expenses.md#33",
+        "finance/expenses.md#32",
+        "finance/expenses.md#29",
+        "finance/expenses.md#21",
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md#6"
+      ],
+      "cited_ids": [
+        "finance/expenses.md#33",
+        "finance/expenses.md#32"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q007",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "I'm 6 foot 7. Am I allowed a better seat on work flights?",
+      "expected_answer": "Yes. Team members taller than 6'5\" (2 m) may upgrade one class, with manager approval.",
+      "expected_pages": [
+        "finance/expenses.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. You are allowed a better seat if your flight exceeds 5 hours of consecutive flight time (book the next class up from economy) or 8+ hours (business class is permitted for frequent travelers meeting specific criteria). Your height does not determine eligibility; only flight duration and frequency do.",
+      "cited_pages": [
+        "finance/expenses.md",
+        "finance/expenses.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/expenses/#airfare",
+        "https://handbook.gitlab.com/handbook/finance/expenses/#international-flights"
+      ],
+      "retrieved_pages": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "people-group/visas.md",
+        "total-rewards/benefits/_index.md",
+        "total-rewards/compensation/compensation-review-cycle/_index.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [
+        "one class",
+        "manager approval"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 19.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/expenses.md#15",
+        "finance/expenses.md#19",
+        "people-group/visas.md#13",
+        "total-rewards/benefits/_index.md#15",
+        "total-rewards/compensation/compensation-review-cycle/_index.md#6"
+      ],
+      "cited_ids": [
+        "finance/expenses.md#15",
+        "finance/expenses.md#19"
+      ],
+      "outcome": "wrong_answer",
+      "reason": "Answer is missing: one class, manager approval"
+    },
+    {
+      "id": "Q008",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "How much do new hires get to set up their home office?",
+      "expected_answer": "New hires get a 1,500 USD (or local currency equivalent) stipend for their home office in their first year. You pay with your own money and claim it in Navan under the expense type 'Work From Home - New Hire Stipend'.",
+      "expected_pages": [
+        "finance/expenses.md"
+      ],
+      "status": "answered",
+      "answer": "New hires receive a $1,500 USD (or equivalent local currency) stipend for home office setup. This is provided via a virtual card accessible only to AP Admins during the first year of employment. Team members must use their own funds to purchase items and submit a claim in Navan with the Expense Type 'Work From Home – New Hire Stipend'.",
+      "cited_pages": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "people-group/general-onboarding/tanewki-tips.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/expenses/#equipment",
+        "https://handbook.gitlab.com/handbook/finance/expenses/#6-purchase-cards",
+        "https://handbook.gitlab.com/handbook/people-group/general-onboarding/tanewki-tips/#equipment-and-expenses"
+      ],
+      "retrieved_pages": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "people-group/general-onboarding/tanewki-tips.md",
+        "finance/expenses.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 25.3,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/expenses.md#50",
+        "finance/expenses.md#85",
+        "people-group/general-onboarding/tanewki-tips.md#18",
+        "finance/expenses.md#66",
+        "finance/expenses.md#53"
+      ],
+      "cited_ids": [
+        "finance/expenses.md#50",
+        "finance/expenses.md#85",
+        "people-group/general-onboarding/tanewki-tips.md#18"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q009",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "I forgot to submit an expense from about four months ago. Can I still get paid back?",
+      "expected_answer": "Only if your manager approves it. Expense claims made more than 90 days after the purchase date are not reimbursed without manager approval.",
+      "expected_pages": [
+        "finance/spending-company-money.md",
+        "finance/expenses.md"
+      ],
+      "status": "answered",
+      "answer": "No, you cannot get paid back for expenses from four months ago based on the provided handbook passages. The documents specify reimbursement timelines of 7 business days (for most entities) or payroll cycles ending by the 6th or 3rd of each month, but they do not state a deadline for submitting late expenses. Submitting an expense outside these guidelines will be flagged as Out of Policy.",
+      "cited_pages": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/expenses/#hotels",
+        "https://handbook.gitlab.com/handbook/finance/expenses/#3-general-guidelines",
+        "https://handbook.gitlab.com/handbook/finance/expenses/#legal-entities"
+      ],
+      "retrieved_pages": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [
+        "90 days",
+        "manager"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 27.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/expenses.md#26",
+        "finance/expenses.md#8",
+        "finance/expenses.md#80",
+        "finance/expenses.md#82",
+        "finance/expenses.md#81"
+      ],
+      "cited_ids": [
+        "finance/expenses.md#26",
+        "finance/expenses.md#8",
+        "finance/expenses.md#80"
+      ],
+      "outcome": "wrong_answer",
+      "reason": "Answer is missing: 90 days, manager"
+    },
+    {
+      "id": "Q010",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "Who do I talk to if I don't feel safe about traveling somewhere for work?",
+      "expected_answer": "Contact the People Safety & Security (PSS) team via Compass or email; they'll connect you with the right resources. You can also ask your manager whether the trip is actually required for your role.",
+      "expected_pages": [
+        "finance/travel/_index.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. If you feel unsafe traveling for work, contact the People Operations team via the onboarding issue template (for new hires) or your assigned People Operations Specialist. For general travel safety, use a VPN on untrusted networks, protect screens in public places, speak securely in crowded areas, and enable 1Password Travel Mode if traveling to risky countries or leaving devices insecurely.",
+      "cited_pages": [
+        "finance/travel/_index.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/travel/#secure-your-data-during-travels"
+      ],
+      "retrieved_pages": [
+        "finance/travel/_index.md",
+        "people-group/visas.md",
+        "people-group/general-onboarding/_index.md",
+        "people-group/general-onboarding/tanewki-tips.md",
+        "people-group/time-off-and-absence/time-away-philosophy.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [
+        "People Safety & Security"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 23.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/travel/_index.md#13",
+        "people-group/visas.md#52",
+        "people-group/general-onboarding/_index.md#1",
+        "people-group/general-onboarding/tanewki-tips.md#22",
+        "people-group/time-off-and-absence/time-away-philosophy.md#5"
+      ],
+      "cited_ids": [
+        "finance/travel/_index.md#13"
+      ],
+      "outcome": "wrong_answer",
+      "reason": "Answer is missing: People Safety & Security"
+    },
+    {
+      "id": "Q011",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "What's the number to call for International SOS if something goes wrong on a business trip?",
+      "expected_answer": "Call International SOS 24/7 on +1 215 942 8226. You can also email philadelphia@internationalsos.com or use the ISOS Assistance App.",
+      "expected_pages": [
+        "finance/travel/_index.md"
+      ],
+      "status": "answered",
+      "answer": "Call +1 215 942 8226.",
+      "cited_pages": [
+        "finance/travel/_index.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/travel/#how-to-access-isos-services"
+      ],
+      "retrieved_pages": [
+        "finance/travel/_index.md",
+        "finance/travel/_index.md",
+        "finance/travel/_index.md",
+        "finance/travel/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 10.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/travel/_index.md#7",
+        "finance/travel/_index.md#6",
+        "finance/travel/_index.md#11",
+        "finance/travel/_index.md#8",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#19"
+      ],
+      "cited_ids": [
+        "finance/travel/_index.md#8"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q012",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "If my luggage gets lost on a business trip, how much does the travel insurance cover?",
+      "expected_answer": "Baggage protection under GitLab's Business Travel Accident policy covers a maximum of $2,500 (see the policy for details).",
+      "expected_pages": [
+        "finance/travel/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md"
+      ],
+      "status": "answered",
+      "answer": "The travel insurance covers lost baggage up to $2,500 per trip. This limit is subject to a maximum of $1,250 per item or set and applies to a maximum of 2 bags.",
+      "cited_pages": [
+        "finance/travel/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/travel/#key-coverage-details",
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#business-travel-emergency-assistance--accident-policy"
+      ],
+      "retrieved_pages": [
+        "finance/travel/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md",
+        "finance/travel/_index.md",
+        "finance/expenses.md",
+        "finance/travel/_index.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 20.4,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/travel/_index.md#10",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#19",
+        "finance/travel/_index.md#7",
+        "finance/expenses.md#39",
+        "finance/travel/_index.md#9"
+      ],
+      "cited_ids": [
+        "finance/travel/_index.md#10",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#19"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q013",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "What should I do if border control demands the password to my work laptop?",
+      "expected_answer": "GitLab recommends complying without protesting. Then engage the Security on-call as soon as you safely can; do the same if a device is seized or taken out of your sight.",
+      "expected_pages": [
+        "finance/travel/_index.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, comply with the request without protesting. If you provide a password or your device is seized/removed from sight, engage Security on-call as soon as possible. Before traveling, power off devices at checkpoints and remove non-essential sensitive data.",
+      "cited_pages": [
+        "finance/travel/_index.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/travel/#secure-your-data-during-travels"
+      ],
+      "retrieved_pages": [
+        "finance/travel/_index.md",
+        "people-group/offboarding/faq.md",
+        "people-group/general-onboarding/tanewki-tips.md",
+        "finance/expenses.md",
+        "people-group/general-onboarding/tanewki-tips.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 22.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/travel/_index.md#14",
+        "people-group/offboarding/faq.md#7",
+        "people-group/general-onboarding/tanewki-tips.md#6",
+        "finance/expenses.md#63",
+        "people-group/general-onboarding/tanewki-tips.md#18"
+      ],
+      "cited_ids": [
+        "finance/travel/_index.md#14"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q014",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "On a customer-sponsored trip inside the US, what's the hotel limit?",
+      "expected_answer": "On sponsored travel you're reimbursed actual lodging costs up to 100% of the GSA lodging rate for the destination city (U.S. Department of State rates for international trips). Lodging above that needs pre-approval.",
+      "expected_pages": [
+        "finance/travel/sponsored.md"
+      ],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "finance/travel/sponsored.md",
+        "finance/travel/sponsored.md",
+        "finance/travel/sponsored.md",
+        "finance/expenses.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": false,
+      "missing_facts": [
+        "GSA"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 25.2,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/travel/sponsored.md#6",
+        "finance/travel/sponsored.md#3",
+        "finance/travel/sponsored.md#1",
+        "finance/expenses.md#12",
+        "finance/expenses.md#30"
+      ],
+      "cited_ids": [],
+      "outcome": "wrongly_refused",
+      "reason": "Found the page but said it wasn't covered"
+    },
+    {
+      "id": "Q015",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "Can I tack a few vacation days onto a customer-sponsored trip?",
+      "expected_answer": "Yes, staying longer is fine, but the extra days won't be covered by GitLab or the customer.",
+      "expected_pages": [
+        "finance/travel/sponsored.md"
+      ],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "finance/travel/sponsored.md",
+        "finance/travel/sponsored.md",
+        "finance/expenses.md",
+        "finance/travel/sponsored.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": false,
+      "missing_facts": [
+        "not covered"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 14.5,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/travel/sponsored.md#6",
+        "finance/travel/sponsored.md#1",
+        "finance/expenses.md#12",
+        "finance/travel/sponsored.md#3",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md#9"
+      ],
+      "cited_ids": [],
+      "outcome": "wrongly_refused",
+      "reason": "Found the page but said it wasn't covered"
+    },
+    {
+      "id": "Q016",
+      "type": "answerable",
+      "topic": "Expenses and travel",
+      "question": "I'm on a sponsored trip within the US. Can I expense laundry?",
+      "expected_answer": "Only if the domestic trip lasts seven or more consecutive days. (On international trips, laundry is already included in the daily incidentals per diem.)",
+      "expected_pages": [
+        "finance/travel/sponsored.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, you can expense laundry for domestic travel lasting seven (7) or more consecutive days. For international travelers, laundry expenses are included in the daily incidental amount and cannot be separately requested.",
+      "cited_pages": [
+        "finance/travel/sponsored.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/travel/sponsored/#meals-and-incidental-expenses-mie"
+      ],
+      "retrieved_pages": [
+        "finance/travel/sponsored.md",
+        "finance/travel/sponsored.md",
+        "finance/travel/sponsored.md",
+        "finance/travel/sponsored.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 26.4,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/travel/sponsored.md#3",
+        "finance/travel/sponsored.md#4",
+        "finance/travel/sponsored.md#6",
+        "finance/travel/sponsored.md#8",
+        "finance/expenses.md#3"
+      ],
+      "cited_ids": [
+        "finance/travel/sponsored.md#3"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q017",
+      "type": "answerable",
+      "topic": "Time off and leave",
+      "question": "Do I have to take my parental leave all in one go, or can I break it up?",
+      "expected_answer": "You can take GitLab's paid Parental Leave all at once or split it into up to three segments. It must be used before the child's first birthday (or the first anniversary of the adoption or placement).",
+      "expected_pages": [
+        "people-group/time-off-and-absence/leave-types.md"
+      ],
+      "status": "answered",
+      "answer": "No, you do not have to take your parental leave all in one go. Under GitLab LTD (UK) policy, leave must be taken in blocks of weeks rather than individual days.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/#unpaid-parental-leave"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+        "total-rewards/benefits/parental-leave-toolkit.md",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md"
+      ],
+      "search_found_page": false,
+      "cited_right_page": false,
+      "missing_facts": [
+        "three segments"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 30.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md#30",
+        "total-rewards/benefits/parental-leave-toolkit.md#5",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md#16",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md#23",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#28"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#28"
+      ],
+      "outcome": "wrong_answer",
+      "reason": "Search didn't find the page; answered from the wrong one"
+    },
+    {
+      "id": "Q018",
+      "type": "answerable",
+      "topic": "Time off and leave",
+      "question": "Does my stock keep vesting if I'm out on a long leave?",
+      "expected_answer": "Stock vesting is paused after six months of continuous leave and resumes on your first day back at work, subject to local law. Questions go to the Stock Admin team via a Compass ticket.",
+      "expected_pages": [
+        "people-group/time-off-and-absence/leave-types.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, your stock keeps vesting after six months of continuous leave. Vesting pauses for the first six months and resumes on your first day back at work.",
+      "cited_pages": [
+        "people-group/time-off-and-absence/leave-types.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/#equity-vesting-during-leave"
+      ],
+      "retrieved_pages": [
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md",
+        "people-group/time-off-and-absence/leave-types.md",
+        "total-rewards/stock-options.md",
+        "total-rewards/compensation/_index.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 21.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/stock-options.md#22",
+        "total-rewards/stock-options.md#21",
+        "people-group/time-off-and-absence/leave-types.md#22",
+        "total-rewards/stock-options.md#5",
+        "total-rewards/compensation/_index.md#8"
+      ],
+      "cited_ids": [
+        "people-group/time-off-and-absence/leave-types.md#22"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q019",
+      "type": "answerable",
+      "topic": "Time off and leave",
+      "question": "How many paid sick days do I get?",
+      "expected_answer": "Up to 25 paid sick days, available from your first day of work and calculated over a rolling 12-month period. It runs alongside any statutory sick leave you're eligible for.",
+      "expected_pages": [
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-group/time-off-and-absence/time-away-philosophy.md",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": false,
+      "missing_facts": [
+        "25",
+        "rolling"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 15.2,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/time-off-and-absence/time-away-philosophy.md#19",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md#27",
+        "people-group/time-off-and-absence/time-off-types.md#14",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md#18",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md#29"
+      ],
+      "cited_ids": [],
+      "outcome": "wrongly_refused",
+      "reason": "Found the page but said it wasn't covered"
+    },
+    {
+      "id": "Q020",
+      "type": "answerable",
+      "topic": "Time off and leave",
+      "question": "I'm off sick for 3 days, do I need a doctor's note?",
+      "expected_answer": "No. For sick absences of less than 6 consecutive days you don't need a sick note, unless your local statutory rules require one. Just tell your manager and log it in Workday as \"Out Sick\".",
+      "expected_pages": [
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "status": "answered",
+      "answer": "No. For sick absences of 1–5 consecutive days, you do not need to provide a sick note unless your local statutory reporting requirements state otherwise.",
+      "cited_pages": [
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#for-sick-absences-that-exceed-6-consecutive-days"
+      ],
+      "retrieved_pages": [
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 26.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/time-off-and-absence/time-off-types.md#17",
+        "people-group/time-off-and-absence/time-off-types.md#25",
+        "people-group/time-off-and-absence/time-off-types.md#16",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md#4",
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md#14"
+      ],
+      "cited_ids": [
+        "people-group/time-off-and-absence/time-off-types.md#17"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q021",
+      "type": "answerable",
+      "topic": "Time off and leave",
+      "question": "Once I book PTO in Workday, will my GitLab.com status show I'm out automatically?",
+      "expected_answer": "No. Time Off by Deel syncs with Workday, Slack and Google Calendar but not with GitLab.com, so for absences over 48 hours you should set your GitLab.com status yourself (profile picture, then Edit Status) with your OOO dates. This also gets you skipped by reviewer roulette.",
+      "expected_pages": [
+        "people-group/time-off-and-absence/time-away-philosophy.md"
+      ],
+      "status": "answered",
+      "answer": "No. Time Off by Deel does not sync with GitLab.com. You must manually update your GitLab.com status by clicking your profile picture and selecting 'Edit Status' to set your out of office dates.",
+      "cited_pages": [
+        "people-group/time-off-and-absence/time-away-philosophy.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-away-philosophy/#time-off-by-deel-features"
+      ],
+      "retrieved_pages": [
+        "people-group/time-off-and-absence/time-away-philosophy.md",
+        "finance/travel/sponsored.md",
+        "finance/expenses.md",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md",
+        "finance/travel/sponsored.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 26.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/time-off-and-absence/time-away-philosophy.md#21",
+        "finance/travel/sponsored.md#4",
+        "finance/expenses.md#22",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md#21",
+        "finance/travel/sponsored.md#3"
+      ],
+      "cited_ids": [
+        "people-group/time-off-and-absence/time-away-philosophy.md#21"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q022",
+      "type": "answerable",
+      "topic": "Time off and leave",
+      "question": "I've been at GitLab in the US for 8 months. Can I take FMLA leave yet?",
+      "expected_answer": "Not yet. FMLA requires 12 months of continuous service and at least 1,250 hours actually worked in the year immediately before the leave starts (PTO doesn't count toward the hours).",
+      "expected_pages": [
+        "people-policies/leave-of-absence/us.md"
+      ],
+      "status": "answered",
+      "answer": "No, you cannot take FMLA leave yet. To be eligible, you must have 12 months of continuous service and 1,250 hours worked in the year immediately before your leave starts. GitLab calculates this as a rolling 12-month period ending on the date you plan to start your leave.",
+      "cited_pages": [
+        "people-policies/leave-of-absence/us.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/#the-family-medical-leave-act-fmla"
+      ],
+      "retrieved_pages": [
+        "people-policies/leave-of-absence/us.md",
+        "people-policies/leave-of-absence/us.md",
+        "people-policies/leave-of-absence/us.md",
+        "people-policies/leave-of-absence/us.md",
+        "people-policies/leave-of-absence/us.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 33.5,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-policies/leave-of-absence/us.md#9",
+        "people-policies/leave-of-absence/us.md#6",
+        "people-policies/leave-of-absence/us.md#8",
+        "people-policies/leave-of-absence/us.md#27",
+        "people-policies/leave-of-absence/us.md#12"
+      ],
+      "cited_ids": [
+        "people-policies/leave-of-absence/us.md#9"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q023",
+      "type": "answerable",
+      "topic": "Time off and leave",
+      "question": "I'm a US team member going on unpaid military leave. Does GitLab pay me anything?",
+      "expected_answer": "Yes. GitLab Inc. pays 100% of your salary for the first 31 calendar days of military leave. If the military or government pays you, GitLab tops you up to 100% of your weekly wages for those first 31 days.",
+      "expected_pages": [
+        "people-policies/leave-of-absence/us.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. GitLab pays you 100% of your salary for the first 31 calendar days of unpaid military leave. If you receive payment from the military or government during this period, GitLab provides supplemental top-up pay equal to 100% of your total weekly wages. For leaves longer than 31 days, eligibility for unpaid leave depends on statutory entitlements and business needs.",
+      "cited_pages": [
+        "people-policies/leave-of-absence/us.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/#us-military-leave"
+      ],
+      "retrieved_pages": [
+        "people-policies/leave-of-absence/us.md",
+        "people-group/time-off-and-absence/leave-types.md",
+        "people-group/time-off-and-absence/leave-types.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 37.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-policies/leave-of-absence/us.md#36",
+        "people-group/time-off-and-absence/leave-types.md#16",
+        "people-group/time-off-and-absence/leave-types.md#15",
+        "people-group/time-off-and-absence/time-off-types.md#18",
+        "people-group/time-off-and-absence/time-off-types.md#26"
+      ],
+      "cited_ids": [
+        "people-policies/leave-of-absence/us.md#36"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q024",
+      "type": "answerable",
+      "topic": "Time off and leave",
+      "question": "Is there something that can help me catch up on what I missed when I come back from leave?",
+      "expected_answer": "Yes. GitLab's 'Back in the Loop' Glean agent scans activity while you were out and gives you a prioritized summary of what you need to know.",
+      "expected_pages": [
+        "total-rewards/benefits/parental-leave-toolkit.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. You can use GitLab's Back in the Loop Glean agent to scan activity and generate a prioritized summary of what you need to know. Additionally, align with your manager on a ramp-up timeline, use async-first practices, leverage AI tools, and schedule coffee chats to catch up.",
+      "cited_pages": [
+        "total-rewards/benefits/parental-leave-toolkit.md",
+        "total-rewards/benefits/parental-leave-toolkit.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/parental-leave-toolkit/#returning-from-leave",
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/parental-leave-toolkit/#returning-from-leave"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/parental-leave-toolkit.md",
+        "total-rewards/benefits/parental-leave-toolkit.md",
+        "people-group/time-off-and-absence/time-away-philosophy.md",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md",
+        "people-group/promotions-transfers.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 31.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/parental-leave-toolkit.md#5",
+        "total-rewards/benefits/parental-leave-toolkit.md#3",
+        "people-group/time-off-and-absence/time-away-philosophy.md#5",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#7",
+        "people-group/promotions-transfers.md#17"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/parental-leave-toolkit.md#5",
+        "total-rewards/benefits/parental-leave-toolkit.md#3"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q025",
+      "type": "answerable",
+      "topic": "Benefits",
+      "question": "How many free therapy sessions do I get through Modern Health?",
+      "expected_answer": "6 complimentary therapy sessions per year, plus 6 coaching sessions. Sessions reset every March 20 and unused ones don't roll over.",
+      "expected_pages": [
+        "total-rewards/benefits/modern-health.md"
+      ],
+      "status": "answered",
+      "answer": "You receive 6 complimentary therapy sessions per year with licensed mental health professionals. These sessions are available to all team members and their dependents worldwide. Unused sessions do not roll over; they reset annually on March 20.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md",
+        "total-rewards/benefits/modern-health.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#modern-health---mental-health-support",
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/modern-health/#key-features"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md",
+        "total-rewards/benefits/modern-health.md",
+        "total-rewards/benefits/modern-health.md",
+        "total-rewards/benefits/modern-health.md",
+        "total-rewards/benefits/modern-health.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 21.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#3",
+        "total-rewards/benefits/modern-health.md#1",
+        "total-rewards/benefits/modern-health.md#3",
+        "total-rewards/benefits/modern-health.md#6",
+        "total-rewards/benefits/modern-health.md#4"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#3",
+        "total-rewards/benefits/modern-health.md#3"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q026",
+      "type": "answerable",
+      "topic": "Benefits",
+      "question": "Is there a budget for courses and conferences? How much can I spend a year?",
+      "expected_answer": "Yes, the Growth and Development Fund gives up to $10,000 each year (January 1 to December 31) for career development such as certifications, conferences and courses, subject to tenure, performance and available budget.",
+      "expected_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, there is a Growth and Development Fund for courses and conferences. You can spend up to $10,000 per year. Eligibility depends on tenure, performance, and available budget. The coverage period runs from January 1st to December 31st, with a grace period until the end of January for December courses.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#growth-and-development-fund"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md",
+        "people-policies/leave-of-absence/us.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 33.5,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#14",
+        "people-policies/leave-of-absence/us.md#5",
+        "finance/expenses.md#73",
+        "finance/expenses.md#3",
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md#31"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#14"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q027",
+      "type": "answerable",
+      "topic": "Benefits",
+      "question": "My country doesn't have a GitLab life insurance plan. Am I covered at all?",
+      "expected_answer": "Yes. Where no local or entity-specific life insurance exists, GitLab provides $20,000 of life insurance coverage (pro-rated for part-time team members), and you name any beneficiary using the Expression of Wishes form uploaded to Workday.",
+      "expected_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md"
+      ],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md",
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md",
+        "people-group/relocation.md",
+        "total-rewards/benefits/general-and-entity-benefits/singapore-pte-ltd.md",
+        "total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia.md"
+      ],
+      "search_found_page": false,
+      "cited_right_page": false,
+      "missing_facts": [
+        "$20,000"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 11.1,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#2",
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md#23",
+        "people-group/relocation.md#15",
+        "total-rewards/benefits/general-and-entity-benefits/singapore-pte-ltd.md#5",
+        "total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia.md#8"
+      ],
+      "cited_ids": [],
+      "outcome": "wrongly_refused",
+      "reason": "Search didn't find the page"
+    },
+    {
+      "id": "Q028",
+      "type": "answerable",
+      "topic": "Benefits",
+      "question": "What's the 401k match in the US?",
+      "expected_answer": "GitLab matches 50% of your contributions on the first 6% of earnings, up to $1,500 a year. Eligibility and vesting are immediate, and the plan is run through Fidelity.",
+      "expected_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md"
+      ],
+      "status": "answered",
+      "answer": "The company matches 50% of contributions on the first 6% of earnings, up to $1,500 annually.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/#401k-plan-with-company-match"
+      ],
+      "retrieved_pages": [
+        "total-rewards/compensation/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md",
+        "total-rewards/benefits/modern-health.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 14.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/compensation/_index.md#20",
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md#26",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md#8",
+        "total-rewards/benefits/modern-health.md#6",
+        "finance/expenses.md#35"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md#26"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q029",
+      "type": "answerable",
+      "topic": "Benefits",
+      "question": "Does GitLab match RRSP contributions in Canada?",
+      "expected_answer": "Yes. The Group RRSP through Canada Life has an employer match of up to 3% of base salary, capped at $2,500 CAD a year, for full-time team members (30+ hours a week).",
+      "expected_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. GitLab matches up to 3% of base salary, with a maximum annual contribution of $2,500 CAD.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits/#registered-retirement-savings-plan-rrsp"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 13.6,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md#8",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md#11",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md#10",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md#9",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md#25"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md#8"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q030",
+      "type": "answerable",
+      "topic": "Benefits",
+      "question": "I'm in the UK. Am I automatically on the AXA private medical plan or do I have to sign up?",
+      "expected_answer": "It is not automatic: you must request enrollment by emailing total-rewards@gitlab.com and Lisa.Holland@wtwco.com (Willis Towers Watson) with your name, date of birth, address, employee ID and any dependants' details. GitLab covers 100% of your own membership (66% for family members), and it is a taxable benefit in kind.",
+      "expected_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md"
+      ],
+      "status": "answered",
+      "answer": "No, enrollment is not automatic. You must request it. Team members are responsible for any Benefit in Kind (BIK) tax that applies.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/#axa-ppp-medical-insurance"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [
+        "total-rewards@gitlab.com",
+        "Lisa.Holland@wtwco.com"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 21.7,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#2",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md#5",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#3",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#4",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md#2"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#2"
+      ],
+      "outcome": "wrong_answer",
+      "reason": "Answer is missing: total-rewards@gitlab.com, Lisa.Holland@wtwco.com"
+    },
+    {
+      "id": "Q031",
+      "type": "answerable",
+      "topic": "Benefits",
+      "question": "How much does GitLab put into my pension in Ireland?",
+      "expected_answer": "New hires are auto-enrolled in the Aviva defined contribution plan at 3% employee and 3% employer; if you raise your own contribution, GitLab matches up to 5% of annual base salary.",
+      "expected_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md"
+      ],
+      "status": "answered",
+      "answer": "GitLab matches up to 5% of your annual base salary. New hires are automatically enrolled with a 3% employee and 3% employer contribution. You can increase contributions, and GitLab will match up to the additional amount.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#pension-plan"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md",
+        "people-policies/ireland-ltd/right-to-disconnect-policy.md",
+        "total-rewards/compensation/_index.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 18.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md#7",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md#8",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md#21",
+        "people-policies/ireland-ltd/right-to-disconnect-policy.md#11",
+        "total-rewards/compensation/_index.md#26"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md#7"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q032",
+      "type": "answerable",
+      "topic": "Benefits",
+      "question": "How much does GitLab chip in for private health insurance in Australia?",
+      "expected_answer": "GitLab subsidises BUPA private health insurance by up to $500 AUD per month (individual or family plans) and covers the related fringe benefits tax; you pay any premium above that.",
+      "expected_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia.md"
+      ],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md",
+        "people-policies/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md"
+      ],
+      "search_found_page": false,
+      "cited_right_page": false,
+      "missing_facts": [
+        "$500"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 11.3,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md#5",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md#2",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md#3",
+        "people-policies/_index.md#41",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md#4"
+      ],
+      "cited_ids": [],
+      "outcome": "wrongly_refused",
+      "reason": "Search didn't find the page"
+    },
+    {
+      "id": "Q033",
+      "type": "answerable",
+      "topic": "Benefits",
+      "question": "Does GitLab pay for my yearly health check-up in Japan?",
+      "expected_answer": "Yes. GitLab reimburses up to ¥15,000 a year for the annual health check-up at a Kyokai Kenpo designated or preferred facility; expense it through Navan with the invoice only (no medical data).",
+      "expected_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. GitLab reimburses up to ¥15,000 annually for a comprehensive health check-up through your Social Insurance benefits. You must schedule at a designated Kyokai Kenpo hospital or preferred facility, complete the screening, and submit an expense invoice only (no medical data) through Navan.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-gk/#health--wellbeing-benefits"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md",
+        "finance/expenses.md",
+        "people-group/contracts-probation-periods.md",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 23.7,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md#2",
+        "finance/expenses.md#35",
+        "people-group/contracts-probation-periods.md#32",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md#6",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md#5"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md#2"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q034",
+      "type": "answerable",
+      "topic": "Benefits",
+      "question": "Do I get an internet allowance for working from home in Mexico?",
+      "expected_answer": "Yes. Team members in Mexico get 2,200 MXN a month (tax-exempt) for internet and electricity, shown as a line on the payslip, plus a one-time 3,000 MXN reimbursement for an ergonomic chair.",
+      "expected_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. GitLab provides a monthly internet allowance of 2,200 MXN (tax-exempt) for team members in Mexico. This amount is reflected as a line item on your payslip.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion/#mexico-"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+        "finance/expenses.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md",
+        "finance/expenses.md",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 22.2,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md#15",
+        "finance/expenses.md#61",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md#16",
+        "finance/expenses.md#47",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md#21"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md#15"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q035",
+      "type": "answerable",
+      "topic": "Pay and incentives",
+      "question": "how do i nominate a teammate for a discretionary bonus?",
+      "expected_answer": "Use the Nominator Bot in Slack (search 'Nominator', click 'Nominate!' and describe how they showed GitLab values), not Workday. The nomination then goes to their manager for approval; self-nominations aren't allowed.",
+      "expected_pages": [
+        "total-rewards/incentives.md"
+      ],
+      "status": "answered",
+      "answer": "Go to Slack, search 'Nominator', and select the Nominator App. Click 'Nominate!' to add details describing how your teammate demonstrated a specific GitLab value. Include relevant issues or merge requests if applicable. Self-nominations are not permitted; any team member in good standing may nominate anyone outside their own team as well.",
+      "cited_pages": [
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/incentives/#who-can-nominate",
+        "https://handbook.gitlab.com/handbook/total-rewards/incentives/#any-gitlab-team-member"
+      ],
+      "retrieved_pages": [
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 21.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/incentives.md#13",
+        "total-rewards/incentives.md#23",
+        "total-rewards/incentives.md#22",
+        "total-rewards/incentives.md#31",
+        "total-rewards/incentives.md#21"
+      ],
+      "cited_ids": [
+        "total-rewards/incentives.md#13",
+        "total-rewards/incentives.md#23"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q036",
+      "type": "answerable",
+      "topic": "Pay and incentives",
+      "question": "If I refer a friend and they get hired, how much is the referral bonus and when do I get it?",
+      "expected_answer": "The base referral bonus is $1,500 (converted at the company exchange rate), paid once the new hire has been employed for 3 months.",
+      "expected_pages": [
+        "total-rewards/incentives.md"
+      ],
+      "status": "answered",
+      "answer": "You receive a $1,500 flat referral bonus once your referred team member has been employed for 3 months. During the limited period from December 8, 2025, to February 23, 2026, this amount increases to $7,000 for Commercial or New Business Account Executive roles and $10,000 for Strategic or Major Account Executive roles. The People Operations team processes these bonuses weekly.",
+      "cited_pages": [
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/incentives/#exceptions",
+        "https://handbook.gitlab.com/handbook/total-rewards/incentives/#referral-bonuses"
+      ],
+      "retrieved_pages": [
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 24.5,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/incentives.md#49",
+        "total-rewards/incentives.md#46",
+        "total-rewards/incentives.md#47",
+        "total-rewards/incentives.md#51",
+        "total-rewards/incentives.md#48"
+      ],
+      "cited_ids": [
+        "total-rewards/incentives.md#49",
+        "total-rewards/incentives.md#46"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q037",
+      "type": "answerable",
+      "topic": "Pay and incentives",
+      "question": "I'm not in sales and not a director. Is there a bonus plan for me, and what's the target?",
+      "expected_answer": "Yes, the Corporate Bonus Plan: the target is 10% of base salary, paid twice a year (half for each six-month period). Actual payout depends on performance rating and budget and can be 80% to 120% of target.",
+      "expected_pages": [
+        "total-rewards/incentives.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. The corporate bonus program applies to eligible team members who are not on the Director+ plan or a sales incentive plan. The target bonus is 10% of base salary. Payout depends on performance rating and budget, ranging from 80% to 120% of the target.",
+      "cited_pages": [
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/incentives/#gitlab-ultimate-with-duo-enterprise",
+        "https://handbook.gitlab.com/handbook/total-rewards/incentives/#gitlab-ultimate-with-duo-enterprise"
+      ],
+      "retrieved_pages": [
+        "total-rewards/compensation/_index.md",
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md",
+        "total-rewards/incentives.md",
+        "total-rewards/compensation/_index.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [
+        "twice"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 97.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/compensation/_index.md#6",
+        "total-rewards/incentives.md#56",
+        "total-rewards/incentives.md#55",
+        "total-rewards/incentives.md#17",
+        "total-rewards/compensation/_index.md#7"
+      ],
+      "cited_ids": [
+        "total-rewards/incentives.md#56",
+        "total-rewards/incentives.md#55"
+      ],
+      "outcome": "wrong_answer",
+      "reason": "Answer is missing: twice"
+    },
+    {
+      "id": "Q038",
+      "type": "answerable",
+      "topic": "Pay and incentives",
+      "question": "If I quit, how long do I have to exercise my vested stock options?",
+      "expected_answer": "You have 90 days (three months) after your termination to exercise your vested options, or you lose them. Unvested options and RSUs are forfeited on your exit date.",
+      "expected_pages": [
+        "total-rewards/stock-options.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, you have three months.",
+      "cited_pages": [
+        "total-rewards/stock-options.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/stock-options/#exercise-window-after-termination"
+      ],
+      "retrieved_pages": [
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 87.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/stock-options.md#32",
+        "total-rewards/stock-options.md#31",
+        "total-rewards/stock-options.md#3",
+        "total-rewards/stock-options.md#35",
+        "total-rewards/stock-options.md#36"
+      ],
+      "cited_ids": [
+        "total-rewards/stock-options.md#32"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q039",
+      "type": "answerable",
+      "topic": "Pay and incentives",
+      "question": "what discount do we get on GitLab stock through the ESPP?",
+      "expected_answer": "The ESPP gives a 15% discount on the fair market value of GitLab Class A stock, and a look-back (up to 24 months) means the lower of the two reference prices is used.",
+      "expected_pages": [
+        "total-rewards/stock-options.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, you get a 15% purchase price discount. This discount applies to the fair market value of Class A common stock on the IPO date or purchase date, whichever is lower.",
+      "cited_pages": [
+        "total-rewards/stock-options.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/stock-options/#what-is-an-espp"
+      ],
+      "retrieved_pages": [
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 13.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/stock-options.md#8",
+        "total-rewards/stock-options.md#13",
+        "total-rewards/stock-options.md#14",
+        "total-rewards/stock-options.md#9",
+        "total-rewards/stock-options.md#15"
+      ],
+      "cited_ids": [
+        "total-rewards/stock-options.md#8"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q040",
+      "type": "answerable",
+      "topic": "Pay and incentives",
+      "question": "My RSUs vested today but they're not showing in E*TRADE yet. Is something wrong?",
+      "expected_answer": "No. Shares aren't expected to post on the vest date itself; the release starts after market close once the closing price is known, so allow up to 5 stock market trading days for them to appear in E*TRADE.",
+      "expected_pages": [
+        "total-rewards/stock-options.md"
+      ],
+      "status": "answered",
+      "answer": "No, this is normal. Shares are not expected to post to E*TRADE on the vest date itself. The release process starts after market close when the closing stock price is available. Allow up to 5 stock market trading days for shares to be reflected in your E*TRADE account.",
+      "cited_pages": [
+        "total-rewards/stock-options.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/stock-options/#rsu-vesting--grant-cadence"
+      ],
+      "retrieved_pages": [
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md",
+        "total-rewards/stock-options.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 17.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/stock-options.md#23",
+        "total-rewards/stock-options.md#6",
+        "total-rewards/stock-options.md#33",
+        "total-rewards/stock-options.md#26",
+        "total-rewards/stock-options.md#28"
+      ],
+      "cited_ids": [
+        "total-rewards/stock-options.md#23"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q041",
+      "type": "answerable",
+      "topic": "Pay and incentives",
+      "question": "Do we get a holiday bonus in France? How is it worked out?",
+      "expected_answer": "Yes. GitLab France S.A.S. pays an annual Holiday Bonus of 1% of your total gross compensation (base, bonuses, commissions, overtime) from the previous 12 months (June 1 to May 31), paid automatically in the June payroll.",
+      "expected_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, GitLab France S.A.S. team members receive an annual Holiday Bonus of 1% of their total gross compensation from the previous 12 months (June 1 to May 31). This includes base salary, bonuses, commissions, and overtime, but is subject to social charges and income tax. It is paid automatically on the June payroll each year.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/#holiday-bonus"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md",
+        "people-policies/france-sas/remote-work-charter.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-policies/france-sas/right-to-disconnect-charter.md",
+        "people-policies/france-sas/remote-work-charter.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 21.5,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md#5",
+        "people-policies/france-sas/remote-work-charter.md#21",
+        "people-group/time-off-and-absence/time-off-types.md#7",
+        "people-policies/france-sas/right-to-disconnect-charter.md#30",
+        "people-policies/france-sas/remote-work-charter.md#22"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md#5"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q042",
+      "type": "answerable",
+      "topic": "Pay and incentives",
+      "question": "When is the 13th salary paid in Brazil?",
+      "expected_answer": "The 13th salary (Christmas bonus), equal to one month's salary, is paid in two parts: one in November (by the 20th) and one in December.",
+      "expected_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md"
+      ],
+      "status": "answered",
+      "answer": "The 13th salary (Christmas Bonus) is paid in two parts: November by the 20th, and December. Pro-ration is available upon termination based on time worked.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/#brazil-"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 18.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md#2",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md#6",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md#7",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md#3",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md#5"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md#2"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q043",
+      "type": "answerable",
+      "topic": "Joining and leaving",
+      "question": "how long am I supposed to spend on onboarding before I start on real team work?",
+      "expected_answer": "GitLab recommends taking at least two full weeks for onboarding and only starting team-specific onboarding and training in week three. You can join in your team's work during the first two weeks but aren't expected to contribute heavily.",
+      "expected_pages": [
+        "people-group/general-onboarding/_index.md",
+        "people-group/general-onboarding/tanewki-tips.md"
+      ],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/general-onboarding/tanewki-tips.md",
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/relocation.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": false,
+      "missing_facts": [
+        "two full weeks"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 9.1,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/general-onboarding/onboarding-buddies.md#10",
+        "people-group/general-onboarding/tanewki-tips.md#18",
+        "people-group/general-onboarding/onboarding-buddies.md#5",
+        "people-group/general-onboarding/onboarding-buddies.md#6",
+        "people-group/relocation.md#17"
+      ],
+      "cited_ids": [],
+      "outcome": "wrongly_refused",
+      "reason": "Found the page but said it wasn't covered"
+    },
+    {
+      "id": "Q044",
+      "type": "answerable",
+      "topic": "Joining and leaving",
+      "question": "How long do I need to have been at GitLab before I can be someone's onboarding buddy?",
+      "expected_answer": "You need to have been at GitLab for 3+ months. If you're interested, tell your manager, since buddies are assigned by the new hire's manager.",
+      "expected_pages": [
+        "people-group/general-onboarding/onboarding-buddies.md"
+      ],
+      "status": "answered",
+      "answer": "You must have been at GitLab for more than 3 months. Your manager is responsible for assigning you as an onboarding buddy.",
+      "cited_pages": [
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/general-onboarding/onboarding-buddies.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/general-onboarding/onboarding-buddies/",
+        "https://handbook.gitlab.com/handbook/people-group/general-onboarding/onboarding-buddies/#how-can-i-become-an-onboarding-buddy"
+      ],
+      "retrieved_pages": [
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/general-onboarding/onboarding-buddies.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 13.7,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/general-onboarding/onboarding-buddies.md#1",
+        "people-group/general-onboarding/onboarding-buddies.md#6",
+        "people-group/general-onboarding/onboarding-buddies.md#5",
+        "people-group/general-onboarding/onboarding-buddies.md#7",
+        "people-group/general-onboarding/onboarding-buddies.md#10"
+      ],
+      "cited_ids": [
+        "people-group/general-onboarding/onboarding-buddies.md#1",
+        "people-group/general-onboarding/onboarding-buddies.md#6"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q045",
+      "type": "answerable",
+      "topic": "Joining and leaving",
+      "question": "Is there someone who can help me with my first merge request to the handbook? Where do I find them?",
+      "expected_answer": "Yes, Merge Request buddies help team members with handbook and website merge requests. Find one by searching the GitLab Team page for 'Merge Request Buddy' or by asking in the #mr-buddies Slack channel.",
+      "expected_pages": [
+        "people-group/general-onboarding/mr-buddies.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. Merge Request buddies can help you with your first merge request to the handbook. To find one, visit the GitLab Team page and search for 'Merge Request Buddy', or ask on Slack in #mr-buddies.",
+      "cited_pages": [
+        "people-group/general-onboarding/mr-buddies.md",
+        "people-group/general-onboarding/mr-buddies.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/general-onboarding/mr-buddies/",
+        "https://handbook.gitlab.com/handbook/people-group/general-onboarding/mr-buddies/#find-a-merge-request-buddy"
+      ],
+      "retrieved_pages": [
+        "people-group/general-onboarding/mr-buddies.md",
+        "people-group/general-onboarding/mr-buddies.md",
+        "people-group/general-onboarding/mr-buddies.md",
+        "people-group/general-onboarding/tanewki-tips.md",
+        "people-group/general-onboarding/_index.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 16.5,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/general-onboarding/mr-buddies.md#1",
+        "people-group/general-onboarding/mr-buddies.md#2",
+        "people-group/general-onboarding/mr-buddies.md#3",
+        "people-group/general-onboarding/tanewki-tips.md#24",
+        "people-group/general-onboarding/_index.md#6"
+      ],
+      "cited_ids": [
+        "people-group/general-onboarding/mr-buddies.md#1",
+        "people-group/general-onboarding/mr-buddies.md#2"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q046",
+      "type": "answerable",
+      "topic": "Joining and leaving",
+      "question": "What time will my accounts get shut off on my last day?",
+      "expected_answer": "Your access is deactivated at 4pm local time on your last day (Monday to Friday).",
+      "expected_pages": [
+        "people-group/offboarding/faq.md"
+      ],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-group/offboarding/faq.md",
+        "people-group/offboarding/faq.md",
+        "people-group/offboarding/faq.md",
+        "total-rewards/stock-options.md",
+        "people-group/offboarding/faq.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": false,
+      "missing_facts": [
+        "4pm"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 8.1,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/offboarding/faq.md#11",
+        "people-group/offboarding/faq.md#9",
+        "people-group/offboarding/faq.md#10",
+        "total-rewards/stock-options.md#31",
+        "people-group/offboarding/faq.md#12"
+      ],
+      "cited_ids": [],
+      "outcome": "wrongly_refused",
+      "reason": "Found the page but said it wasn't covered"
+    },
+    {
+      "id": "Q047",
+      "type": "answerable",
+      "topic": "Joining and leaving",
+      "question": "can I just wipe my work laptop myself before I leave?",
+      "expected_answer": "No. The laptop must be wiped on your last day by an IT Ops team member (for logs), so book an appointment with IT Ops; contact IT via Compass or it-help@gitlab.com.",
+      "expected_pages": [
+        "people-group/offboarding/faq.md"
+      ],
+      "status": "answered",
+      "answer": "No, you cannot wipe your own laptop. It is required that an IT Ops team member performs the wipe on your last day for log purposes. You must book an appointment with them instead.",
+      "cited_pages": [
+        "people-group/offboarding/faq.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/offboarding/faq/#laptop-wipe"
+      ],
+      "retrieved_pages": [
+        "people-group/offboarding/faq.md",
+        "people-group/offboarding/_index.md",
+        "people-group/offboarding/_index.md",
+        "people-group/general-onboarding/tanewki-tips.md",
+        "people-group/offboarding/faq.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 14.2,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/offboarding/faq.md#11",
+        "people-group/offboarding/_index.md#2",
+        "people-group/offboarding/_index.md#1",
+        "people-group/general-onboarding/tanewki-tips.md#18",
+        "people-group/offboarding/faq.md#12"
+      ],
+      "cited_ids": [
+        "people-group/offboarding/faq.md#11"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q048",
+      "type": "answerable",
+      "topic": "Joining and leaving",
+      "question": "I work in Japan and I'm going to resign. Is there anything extra I need to do besides Workday?",
+      "expected_answer": "Yes. Team members in Japan must also complete the Japan resignation form and send it to payroll via Compass by the 10th of the month, so the local provider can process taxes correctly.",
+      "expected_pages": [
+        "people-group/offboarding/_index.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. Team members in Japan must complete a resignation form and send it to payroll via Compass by the 10th of the month for correct taxations.",
+      "cited_pages": [
+        "people-group/offboarding/_index.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/offboarding/#japan"
+      ],
+      "retrieved_pages": [
+        "people-group/offboarding/_index.md",
+        "people-group/offboarding/faq.md",
+        "people-group/time-off-and-absence/time-away-philosophy.md",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md",
+        "people-group/visas.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 15.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/offboarding/_index.md#8",
+        "people-group/offboarding/faq.md#5",
+        "people-group/time-off-and-absence/time-away-philosophy.md#23",
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-gk.md#6",
+        "people-group/visas.md#11"
+      ],
+      "cited_ids": [
+        "people-group/offboarding/_index.md#8"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q049",
+      "type": "answerable",
+      "topic": "Moving and growing",
+      "question": "How long do I have to work at GitLab before I'm eligible to relocate?",
+      "expected_answer": "You need at least one year of tenure at GitLab to be eligible for a relocation.",
+      "expected_pages": [
+        "people-group/relocation.md"
+      ],
+      "status": "answered",
+      "answer": "You must have satisfied a required one year tenure to be eligible for relocation.",
+      "cited_pages": [
+        "people-group/relocation.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/relocation/#considerations-and-eligibility"
+      ],
+      "retrieved_pages": [
+        "people-group/relocation.md",
+        "people-group/relocation.md",
+        "people-group/relocation.md",
+        "people-group/relocation.md",
+        "people-group/relocation.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 17.5,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/relocation.md#15",
+        "people-group/relocation.md#18",
+        "people-group/relocation.md#16",
+        "people-group/relocation.md#24",
+        "people-group/relocation.md#45"
+      ],
+      "cited_ids": [
+        "people-group/relocation.md#15"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q050",
+      "type": "answerable",
+      "topic": "Moving and growing",
+      "question": "How many days a year can I work from somewhere other than my home location?",
+      "expected_answer": "A maximum total of 183 days (about 6 months) per calendar year outside your primary location in Workday, and you need manager approval whatever the length. Longer than that counts as a long-term relocation.",
+      "expected_pages": [
+        "people-group/relocation.md"
+      ],
+      "status": "answered",
+      "answer": "You may live or work outside your primary location for a maximum total of 183 days (approximately 6 months) per calendar year. You must reside in your primary location for at least 183 days within the same year. This limit applies to all team members, including digital nomads.",
+      "cited_pages": [
+        "people-group/relocation.md",
+        "people-group/relocation.md",
+        "people-group/relocation.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/relocation/#short-term-stay-definition",
+        "https://handbook.gitlab.com/handbook/people-group/relocation/#importance-of-communicating-location",
+        "https://handbook.gitlab.com/handbook/people-group/relocation/#digital-nomads"
+      ],
+      "retrieved_pages": [
+        "people-group/relocation.md",
+        "people-group/relocation.md",
+        "finance/expenses.md",
+        "people-group/relocation.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 34.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/relocation.md#8",
+        "people-group/relocation.md#3",
+        "finance/expenses.md#50",
+        "people-group/relocation.md#5",
+        "finance/expenses.md#39"
+      ],
+      "cited_ids": [
+        "people-group/relocation.md#8",
+        "people-group/relocation.md#3",
+        "people-group/relocation.md#5"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q051",
+      "type": "answerable",
+      "topic": "Moving and growing",
+      "question": "If I move to the Netherlands, how long does the 30% tax ruling last?",
+      "expected_answer": "The 30% ruling is granted for five years and lets highly skilled migrants receive 30% of their employment income tax free.",
+      "expected_pages": [
+        "people-group/visas.md"
+      ],
+      "status": "answered",
+      "answer": "The 30% ruling lasts for five years.",
+      "cited_pages": [
+        "people-group/visas.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md",
+        "people-group/visas.md",
+        "people-group/visas.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/visas/#30-ruling-in-the-netherlands",
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/#30-tax-ruling",
+        "https://handbook.gitlab.com/handbook/people-group/visas/#30-ruling-in-the-netherlands",
+        "https://handbook.gitlab.com/handbook/people-group/visas/#transferring-the-30-ruling-from-a-previous-employer"
+      ],
+      "retrieved_pages": [
+        "people-group/visas.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md",
+        "people-group/visas.md",
+        "people-group/relocation.md",
+        "people-group/visas.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 20.4,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/visas.md#14",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md#14",
+        "people-group/visas.md#15",
+        "people-group/relocation.md#34",
+        "people-group/visas.md#16"
+      ],
+      "cited_ids": [
+        "people-group/visas.md#14",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md#14",
+        "people-group/visas.md#15",
+        "people-group/visas.md#16"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q052",
+      "type": "answerable",
+      "topic": "Moving and growing",
+      "question": "Does GitLab pay the fee for an Irish Critical Skills Employment Permit?",
+      "expected_answer": "No. The €1,000 processing fee must be paid by the applicant; GitLab does not cover application costs. If the application is unsuccessful, 90% of the fee is refunded.",
+      "expected_pages": [
+        "people-group/visas.md"
+      ],
+      "status": "answered",
+      "answer": "No, GitLab does not pay the fee. The processing fee is €1,000 and must be paid by the applicant. If the application is unsuccessful, 90% of the fee will be refunded.",
+      "cited_pages": [
+        "people-group/visas.md",
+        "people-group/visas.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/visas/#critical-skills-employment-permit-ireland",
+        "https://handbook.gitlab.com/handbook/people-group/visas/#fee"
+      ],
+      "retrieved_pages": [
+        "people-group/visas.md",
+        "people-group/visas.md",
+        "people-group/visas.md",
+        "people-group/visas.md",
+        "people-group/visas.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 27.6,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/visas.md#22",
+        "people-group/visas.md#27",
+        "people-group/visas.md#25",
+        "people-group/visas.md#26",
+        "people-group/visas.md#23"
+      ],
+      "cited_ids": [
+        "people-group/visas.md#22",
+        "people-group/visas.md#27"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q053",
+      "type": "answerable",
+      "topic": "Moving and growing",
+      "question": "If I do the CFO shadow program, does that affect when I can trade GitLab stock?",
+      "expected_answer": "Yes. Being a CFO Shadow puts you on the Designated Insider list for that quarter, so you must request pre-clearance to trade during the open window.",
+      "expected_pages": [
+        "finance/growth-and-development/cfo-shadow-program.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. Participating places you on the Designated Insider list for that quarter. You must request pre-clearance to trade during the open window.",
+      "cited_pages": [
+        "finance/growth-and-development/cfo-shadow-program.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/growth-and-development/cfo-shadow-program/#confidentiality"
+      ],
+      "retrieved_pages": [
+        "finance/growth-and-development/cfo-shadow-program.md",
+        "finance/growth-and-development/cfo-shadow-program.md",
+        "finance/growth-and-development/_index.md",
+        "finance/growth-and-development/cfo-shadow-program.md",
+        "finance/growth-and-development/cfo-shadow-program.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 20.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/growth-and-development/cfo-shadow-program.md#5",
+        "finance/growth-and-development/cfo-shadow-program.md#3",
+        "finance/growth-and-development/_index.md#3",
+        "finance/growth-and-development/cfo-shadow-program.md#1",
+        "finance/growth-and-development/cfo-shadow-program.md#2"
+      ],
+      "cited_ids": [
+        "finance/growth-and-development/cfo-shadow-program.md#5"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q054",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "Is it ok to use my work MacBook to check personal email or watch a movie?",
+      "expected_answer": "Yes. Private use of GitLab property like your MacBook is fine as long as it doesn't violate the law, harm GitLab or interfere with intellectual property. Details are in the Internal Acceptable Use Policy.",
+      "expected_pages": [
+        "finance/spending-company-money.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, you may privately use your GitLab property, such as a MacBook, to check personal emails or watch a movie. This is allowed as long as it does not violate the law, harm GitLab, or interfere with Intellectual Property.",
+      "cited_pages": [
+        "finance/spending-company-money.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/spending-company-money/#guidelines"
+      ],
+      "retrieved_pages": [
+        "finance/spending-company-money.md",
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/general-onboarding/tanewki-tips.md",
+        "people-group/general-onboarding/tanewki-tips.md",
+        "finance/travel/sponsored.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 28.6,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/spending-company-money.md#2",
+        "people-group/general-onboarding/onboarding-buddies.md#8",
+        "people-group/general-onboarding/tanewki-tips.md#6",
+        "people-group/general-onboarding/tanewki-tips.md#21",
+        "finance/travel/sponsored.md#6"
+      ],
+      "cited_ids": [
+        "finance/spending-company-money.md#2"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q055",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "What happens if someone knowingly expenses personal stuff that the policy doesn't cover?",
+      "expected_answer": "Knowingly submitting personal purchases that aren't covered by the expense policy is a violation of GitLab's Code of Business Conduct & Ethics.",
+      "expected_pages": [
+        "finance/spending-company-money.md"
+      ],
+      "status": "answered",
+      "answer": "Knowingly submitting expenses for personal purchases not covered by the expense policy is a violation of the Code of Business Conduct & Ethics.",
+      "cited_pages": [
+        "finance/spending-company-money.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/spending-company-money/#guidelines"
+      ],
+      "retrieved_pages": [
+        "finance/spending-company-money.md",
+        "finance/expenses.md",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md",
+        "finance/travel/_index.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 22.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/spending-company-money.md#2",
+        "finance/expenses.md#88",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#2",
+        "finance/travel/_index.md#10",
+        "finance/expenses.md#76"
+      ],
+      "cited_ids": [
+        "finance/spending-company-money.md#2"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q056",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "How many days can someone not show up without telling anyone before it counts as job abandonment?",
+      "expected_answer": "Three consecutive workdays absent, with no time off entered and no contact with your manager, can lead to termination for job abandonment (unless local law says otherwise). The time-away page puts it as 72 hours without notification.",
+      "expected_pages": [
+        "people-policies/_index.md",
+        "people-group/time-off-and-absence/time-away-philosophy.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, absence for 72 hours (3 consecutive workdays) without notification could be deemed job abandonment. However, if the absence is due to an emergency outside your control, you should notify your manager and consider using flexible time off instead.",
+      "cited_pages": [
+        "people-group/time-off-and-absence/time-away-philosophy.md",
+        "people-policies/_index.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-away-philosophy/#timely--transparent-communication",
+        "https://handbook.gitlab.com/handbook/people-policies/#exceptions-to-the-job-abandonment-policy"
+      ],
+      "retrieved_pages": [
+        "people-group/time-off-and-absence/time-away-philosophy.md",
+        "finance/expenses.md",
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/visas.md",
+        "people-policies/_index.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 31.2,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/time-off-and-absence/time-away-philosophy.md#8",
+        "finance/expenses.md#7",
+        "people-group/general-onboarding/onboarding-buddies.md#1",
+        "people-group/visas.md#51",
+        "people-policies/_index.md#18"
+      ],
+      "cited_ids": [
+        "people-group/time-off-and-absence/time-away-philosophy.md#8",
+        "people-policies/_index.md#18"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q057",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "I'm in the US and hurt my ankle at a co-working space while working. What am I supposed to do?",
+      "expected_answer": "Get medical attention if it's serious, report the injury to your manager as soon as possible, and contact the Absence Management team through Compass within 24 hours of the injury. They will give you the claim paperwork and explain your benefits.",
+      "expected_pages": [
+        "people-policies/_index.md"
+      ],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "people-group/general-onboarding/tanewki-tips.md"
+      ],
+      "search_found_page": false,
+      "cited_right_page": false,
+      "missing_facts": [
+        "24 hours",
+        "Absence Management"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 15.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/expenses.md#47",
+        "finance/expenses.md#46",
+        "finance/expenses.md#48",
+        "finance/expenses.md#61",
+        "people-group/general-onboarding/tanewki-tips.md#18"
+      ],
+      "cited_ids": [],
+      "outcome": "wrongly_refused",
+      "reason": "Search didn't find the page"
+    },
+    {
+      "id": "Q058",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "I'm with GitLab Ltd in the UK and signed the 48-hour week opt-out. Can I take it back, and how much notice do I need to give?",
+      "expected_answer": "Yes, you can cancel your opt-out agreement at any time, but you must give three months' notice.",
+      "expected_pages": [
+        "people-policies/_index.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, you can cancel your opt-out agreement at any time. You must give three months' notice.",
+      "cited_pages": [
+        "people-policies/_index.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-policies/#united-kingdom"
+      ],
+      "retrieved_pages": [
+        "people-policies/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md",
+        "people-policies/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 21.3,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-policies/_index.md#40",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#26",
+        "people-policies/_index.md#39",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#14",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#15"
+      ],
+      "cited_ids": [
+        "people-policies/_index.md#40"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q059",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "I'm in the US. How do I get a copy of my personnel file?",
+      "expected_answer": "Send a written request to dpo@gitlab.com. This works for current and former team members, and some records can also be accessed anytime in Workday.",
+      "expected_pages": [
+        "people-policies/inc-usa.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. Current and former team members in the US can request a copy of their personnel file in writing to dpo@gitlab.com. Additionally, team members can access certain records at any time via Workday.",
+      "cited_pages": [
+        "people-policies/inc-usa.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-policies/inc-usa/#us-access-to-personnel-records"
+      ],
+      "retrieved_pages": [
+        "people-policies/inc-usa.md",
+        "people-policies/_index.md",
+        "people-policies/inc-usa.md",
+        "finance/travel/sponsored.md",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 23.3,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-policies/inc-usa.md#17",
+        "people-policies/_index.md#7",
+        "people-policies/inc-usa.md#14",
+        "finance/travel/sponsored.md#4",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#22"
+      ],
+      "cited_ids": [
+        "people-policies/inc-usa.md#17"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q060",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "US team member here. I saw what looked like harassment of a coworker. How quickly am I supposed to report it?",
+      "expected_answer": "Within 48 hours of the incident, to a member of management, an HR representative or the Director of Legal - Employment, under GitLab Inc.'s EEO policy.",
+      "expected_pages": [
+        "people-policies/inc-usa.md"
+      ],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-group/anti-harassment.md",
+        "people-group/anti-harassment.md",
+        "people-policies/_index.md",
+        "finance/growth-and-development/finbt-mentorship.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": false,
+      "cited_right_page": false,
+      "missing_facts": [
+        "48 hours"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 28.2,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/anti-harassment.md#40",
+        "people-group/anti-harassment.md#22",
+        "people-policies/_index.md#23",
+        "finance/growth-and-development/finbt-mentorship.md#23",
+        "finance/expenses.md#7"
+      ],
+      "cited_ids": [],
+      "outcome": "wrongly_refused",
+      "reason": "Search didn't find the page"
+    },
+    {
+      "id": "Q061",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "I work for GitLab France. Is there a time window I'm supposed to do my hours in?",
+      "expected_answer": "Yes. You organise your own time, but within the company's regular working time slots of 9am to 8pm. You must also keep your agreed availability periods and the legal minimum rest of 11 consecutive hours between working days and 35 consecutive hours a week.",
+      "expected_pages": [
+        "people-policies/france-sas/remote-work-charter.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. You must respect the regular working time slots applicable in the Company, which are between 9am and 8pm. Additionally, you must adhere to minimum rest periods mandated by French legislation: 11 consecutive hours between work days and 35 consecutive hours per week.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md",
+        "people-policies/france-sas/remote-work-charter.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/#working-hours-tracking",
+        "https://handbook.gitlab.com/handbook/people-policies/france-sas/remote-work-charter/#4-organisation-of-the-working-time"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md",
+        "people-policies/france-sas/right-to-disconnect-charter.md",
+        "people-policies/france-sas/remote-work-charter.md",
+        "people-policies/france-sas/right-to-disconnect-charter.md",
+        "people-policies/france-sas/right-to-disconnect-charter.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 26.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md#15",
+        "people-policies/france-sas/right-to-disconnect-charter.md#33",
+        "people-policies/france-sas/remote-work-charter.md#25",
+        "people-policies/france-sas/right-to-disconnect-charter.md#27",
+        "people-policies/france-sas/right-to-disconnect-charter.md#29"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md#15",
+        "people-policies/france-sas/remote-work-charter.md#25"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q062",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "I'm at GitLab France. Is my manager allowed to phone me after my working hours?",
+      "expected_answer": "Not unless there's an established emergency. Under the France Right to Disconnect Charter, managers may not phone their reports outside working time, and you don't have to read or answer emails, calls or messages during rest periods or vacations.",
+      "expected_pages": [
+        "people-policies/france-sas/right-to-disconnect-charter.md"
+      ],
+      "status": "answered",
+      "answer": "No. Employees must not routinely email or call outside regular working hours (9am–8pm) unless an exceptional circumstance arises, which must be communicated immediately to the manager. Managers are also required to respect minimum rest periods (11 consecutive hours between days and 35 per week).",
+      "cited_pages": [
+        "people-policies/france-sas/right-to-disconnect-charter.md",
+        "people-policies/france-sas/remote-work-charter.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-policies/france-sas/right-to-disconnect-charter/#5-commitment-and-responsibilities",
+        "https://handbook.gitlab.com/handbook/people-policies/france-sas/remote-work-charter/#4-organisation-of-the-working-time"
+      ],
+      "retrieved_pages": [
+        "people-policies/france-sas/right-to-disconnect-charter.md",
+        "people-policies/france-sas/right-to-disconnect-charter.md",
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md",
+        "people-policies/france-sas/remote-work-charter.md",
+        "people-group/time-off-and-absence/time-away-philosophy.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [
+        "emergency"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 26.5,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-policies/france-sas/right-to-disconnect-charter.md#27",
+        "people-policies/france-sas/right-to-disconnect-charter.md#33",
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md#15",
+        "people-policies/france-sas/remote-work-charter.md#25",
+        "people-group/time-off-and-absence/time-away-philosophy.md#16"
+      ],
+      "cited_ids": [
+        "people-policies/france-sas/right-to-disconnect-charter.md#27",
+        "people-policies/france-sas/remote-work-charter.md#25"
+      ],
+      "outcome": "wrong_answer",
+      "reason": "Answer is missing: emergency"
+    },
+    {
+      "id": "Q063",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "I'm in Ireland and my manager keeps ignoring the right to disconnect. Who can I go to if I'm not comfortable raising it with them?",
+      "expected_answer": "Contact Team Member Relations at teammemberrelations@gitlab.com.",
+      "expected_pages": [
+        "people-policies/ireland-ltd/right-to-disconnect-policy.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, you can contact Team Member Relations at teammemberrelations@gitlab.com. If your manager is not complying with the Right to Disconnect Policy or you are uncomfortable raising the issue with them, this is the designated contact point.",
+      "cited_pages": [
+        "people-policies/ireland-ltd/right-to-disconnect-policy.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-policies/ireland-ltd/right-to-disconnect-policy/#11-raising-concerns"
+      ],
+      "retrieved_pages": [
+        "people-policies/ireland-ltd/right-to-disconnect-policy.md",
+        "people-policies/france-sas/right-to-disconnect-charter.md",
+        "people-policies/ireland-ltd/right-to-disconnect-policy.md",
+        "people-policies/ireland-ltd/right-to-disconnect-policy.md",
+        "people-policies/ireland-ltd/right-to-disconnect-policy.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 20.1,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-policies/ireland-ltd/right-to-disconnect-policy.md#15",
+        "people-policies/france-sas/right-to-disconnect-charter.md#35",
+        "people-policies/ireland-ltd/right-to-disconnect-policy.md#12",
+        "people-policies/ireland-ltd/right-to-disconnect-policy.md#9",
+        "people-policies/ireland-ltd/right-to-disconnect-policy.md#5"
+      ],
+      "cited_ids": [
+        "people-policies/ireland-ltd/right-to-disconnect-policy.md#15"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q064",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "I'm at GitLab India and need an interpreter for an upcoming training. How far ahead should I ask?",
+      "expected_answer": "At least one week before the scheduled start of the induction or training. The same applies to other reasonable accommodations such as assistive aids or accessible materials.",
+      "expected_pages": [
+        "people-policies/india-ltd/india-eop-policy.md"
+      ],
+      "status": "answered",
+      "answer": "You must request the interpreter at least one week prior to the scheduled date of commencement of your induction or training.",
+      "cited_pages": [
+        "people-policies/india-ltd/india-eop-policy.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-policies/india-ltd/india-eop-policy/#16-other-facilities"
+      ],
+      "retrieved_pages": [
+        "people-policies/india-ltd/india-eop-policy.md",
+        "people-group/offboarding/faq.md",
+        "people-group/visas.md",
+        "people-group/time-off-and-absence/time-away-philosophy.md",
+        "people-group/general-onboarding/onboarding-buddies.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 13.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-policies/india-ltd/india-eop-policy.md#11",
+        "people-group/offboarding/faq.md#32",
+        "people-group/visas.md#10",
+        "people-group/time-off-and-absence/time-away-philosophy.md#12",
+        "people-group/general-onboarding/onboarding-buddies.md#2"
+      ],
+      "cited_ids": [
+        "people-policies/india-ltd/india-eop-policy.md#11"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q065",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "Who does GitLab India's sexual harassment policy cover?",
+      "expected_answer": "All 'employees' in a broad sense: permanent and temporary team members (including during probation), interns, and contract workers or vendors/consultants providing services to GitLab, for conduct during the course of their work for GitLab.",
+      "expected_pages": [
+        "people-policies/india-ltd/india-sexual-harassment-policy.md"
+      ],
+      "status": "answered",
+      "answer": "The policy covers all employees of GitLab India Private Limited. This includes permanent and temporary team members (including those on probation), interns, contract workers, vendors, consultants, and business associates. It applies to any allegations made against an employee if the conduct occurred during their work for GitLab, including remote interactions.",
+      "cited_pages": [
+        "people-policies/india-ltd/india-sexual-harassment-policy.md",
+        "people-policies/_index.md",
+        "people-group/anti-harassment.md",
+        "people-policies/india-ltd/india-sexual-harassment-policy.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-policies/india-ltd/india-sexual-harassment-policy/#11-introduction",
+        "https://handbook.gitlab.com/handbook/people-policies/#india",
+        "https://handbook.gitlab.com/handbook/people-group/anti-harassment/#gitlab-india-private-limited",
+        "https://handbook.gitlab.com/handbook/people-policies/india-ltd/india-sexual-harassment-policy/#12-scope"
+      ],
+      "retrieved_pages": [
+        "people-policies/india-ltd/india-sexual-harassment-policy.md",
+        "people-policies/_index.md",
+        "people-group/anti-harassment.md",
+        "people-policies/india-ltd/india-sexual-harassment-policy.md",
+        "people-policies/india-ltd/india-sexual-harassment-policy.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 23.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-policies/india-ltd/india-sexual-harassment-policy.md#3",
+        "people-policies/_index.md#44",
+        "people-group/anti-harassment.md#33",
+        "people-policies/india-ltd/india-sexual-harassment-policy.md#4",
+        "people-policies/india-ltd/india-sexual-harassment-policy.md#16"
+      ],
+      "cited_ids": [
+        "people-policies/india-ltd/india-sexual-harassment-policy.md#3",
+        "people-policies/_index.md#44",
+        "people-group/anti-harassment.md#33",
+        "people-policies/india-ltd/india-sexual-harassment-policy.md#4"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q066",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "I lost my work laptop on the train, what should I do?",
+      "expected_answer": "Email panic@gitlab.com right away so the security team can respond immediately. If the laptop was stolen, GitLab may ask for documentation such as a police report.",
+      "expected_pages": [
+        "people-group/acceptable-use-policy.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. Send an email to panic@gitlab.com immediately. The production and security teams will handle it right away. GitLab reserves the right to request documentation of the theft or a police report.",
+      "cited_pages": [
+        "people-group/acceptable-use-policy.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/#lost-or-stolen-procedures"
+      ],
+      "retrieved_pages": [
+        "people-group/acceptable-use-policy.md",
+        "people-group/acceptable-use-policy.md",
+        "people-policies/france-sas/remote-work-charter.md",
+        "people-policies/france-sas/remote-work-charter.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 17.1,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/acceptable-use-policy.md#22",
+        "people-group/acceptable-use-policy.md#18",
+        "people-policies/france-sas/remote-work-charter.md#34",
+        "people-policies/france-sas/remote-work-charter.md#27",
+        "finance/expenses.md#63"
+      ],
+      "cited_ids": [
+        "people-group/acceptable-use-policy.md#22"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q067",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "Is it OK to use WhatsApp to chat with coworkers about work?",
+      "expected_answer": "No. All GitLab-related conversations need to take place in Slack, ideally the official Slack mobile or web app; Zoom chat is acceptable during a video call.",
+      "expected_pages": [
+        "people-group/acceptable-use-policy.md"
+      ],
+      "status": "answered",
+      "answer": "No, it is not OK. All GitLab-related conversations must take place in Slack. Using WhatsApp or other integrated chat applications can lead to work conversations crossing platforms or being sent to external contacts, which violates security and compliance efforts.",
+      "cited_pages": [
+        "people-group/acceptable-use-policy.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/acceptable-use-policy/#mobile-messaging"
+      ],
+      "retrieved_pages": [
+        "finance/growth-and-development/finbt-mentorship.md",
+        "people-group/acceptable-use-policy.md",
+        "finance/growth-and-development/finbt-mentorship.md",
+        "finance/growth-and-development/cfo-shadow-program.md",
+        "people-group/anti-harassment.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 21.2,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/growth-and-development/finbt-mentorship.md#10",
+        "people-group/acceptable-use-policy.md#19",
+        "finance/growth-and-development/finbt-mentorship.md#21",
+        "finance/growth-and-development/cfo-shadow-program.md#14",
+        "people-group/anti-harassment.md#22"
+      ],
+      "cited_ids": [
+        "people-group/acceptable-use-policy.md#19"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q068",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "How do I contact Team Member Relations about something private, and how fast do they reply?",
+      "expected_answer": "Email teammemberrelations@gitlab.com; the Team Member Relations team responds within one business day.",
+      "expected_pages": [
+        "people-group/team-member-relations.md"
+      ],
+      "status": "answered",
+      "answer": "Email teammemberrelations@gitlab.com to discuss a private matter. The Team Member Relations team will respond within one business day.",
+      "cited_pages": [
+        "total-rewards/incentives.md",
+        "people-policies/india-ltd/india-eop-policy.md",
+        "people-group/team-member-relations.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/incentives/#efficiency-award",
+        "https://handbook.gitlab.com/handbook/people-policies/india-ltd/india-eop-policy/#110-disability-data-and-maintenance-of-records",
+        "https://handbook.gitlab.com/handbook/people-group/team-member-relations/#team-member-relations-function"
+      ],
+      "retrieved_pages": [
+        "total-rewards/incentives.md",
+        "people-policies/india-ltd/india-eop-policy.md",
+        "people-group/team-member-relations.md",
+        "people-policies/india-ltd/india-eop-policy.md",
+        "people-group/anti-harassment.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 21.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/incentives.md#38",
+        "people-policies/india-ltd/india-eop-policy.md#14",
+        "people-group/team-member-relations.md#4",
+        "people-policies/india-ltd/india-eop-policy.md#3",
+        "people-group/anti-harassment.md#15"
+      ],
+      "cited_ids": [
+        "total-rewards/incentives.md#38",
+        "people-policies/india-ltd/india-eop-policy.md#14",
+        "people-group/team-member-relations.md#4"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q069",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "I'm in Belgium and my harassment complaint couldn't be resolved internally. Who handles it now?",
+      "expected_answer": "Mensura, an external health and safety service engaged by GitLab, handles harassment complaints in Belgium that can't be resolved informally and internally; you can request an informal or formal psychosocial intervention.",
+      "expected_pages": [
+        "people-group/anti-harassment.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, GitLab BV (Belgium) uses an external health and safety service called Mensura to handle harassment complaints that cannot be resolved informally or internally. Team members may contact Mensura for either informal or formal psychosocial intervention.",
+      "cited_pages": [
+        "people-group/anti-harassment.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/anti-harassment/#gitlab-bv-belgium"
+      ],
+      "retrieved_pages": [
+        "people-group/anti-harassment.md",
+        "people-group/anti-harassment.md",
+        "people-group/anti-harassment.md",
+        "people-group/anti-harassment.md",
+        "people-group/anti-harassment.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 25.5,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/anti-harassment.md#29",
+        "people-group/anti-harassment.md#20",
+        "people-group/anti-harassment.md#41",
+        "people-group/anti-harassment.md#27",
+        "people-group/anti-harassment.md#17"
+      ],
+      "cited_ids": [
+        "people-group/anti-harassment.md#29"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q070",
+      "type": "answerable",
+      "topic": "Conduct and policies",
+      "question": "I want to do some freelance work on weekends. Do I need to tell anyone?",
+      "expected_answer": "Yes. Before starting any outside activity, paid or unpaid, you must disclose it in writing: email your direct manager for approval with Team Member Relations (teammemberrelations@gitlab.com) in copy, after checking your contract allows it.",
+      "expected_pages": [
+        "people-group/contracts-probation-periods.md"
+      ],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-group/visas.md",
+        "total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia.md",
+        "people-group/offboarding/_index.md",
+        "finance/expenses.md",
+        "people-group/general-onboarding/tanewki-tips.md"
+      ],
+      "search_found_page": false,
+      "cited_right_page": false,
+      "missing_facts": [
+        "Team Member Relations"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 12.1,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/visas.md#51",
+        "total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia.md#11",
+        "people-group/offboarding/_index.md#43",
+        "finance/expenses.md#7",
+        "people-group/general-onboarding/tanewki-tips.md#23"
+      ],
+      "cited_ids": [],
+      "outcome": "wrongly_refused",
+      "reason": "Search didn't find the page"
+    },
+    {
+      "id": "Q071",
+      "type": "tricky",
+      "topic": "Expenses and travel",
+      "question": "I work in the Netherlands. Can I just expense my home internet in Navan every month like everyone else?",
+      "expected_answer": "No. Netherlands team members shouldn't expense internet in Navan (those claims are rejected). Instead, fill in and sign the Regeling Internet Thuis form and send it to the HRSavvy team at payroll@savvy-group.eu, unless it was already done at onboarding.",
+      "expected_pages": [
+        "finance/expenses.md"
+      ],
+      "status": "answered",
+      "answer": "No. Team members in the Netherlands must complete and sign the Regeling Internet Thuis form and send it to payroll@savvy-group.eu. You cannot expense internet costs via Navan; those claims will be rejected.",
+      "cited_pages": [
+        "finance/expenses.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md",
+        "finance/expenses.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/expenses/#internet",
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/#internet-support",
+        "https://handbook.gitlab.com/handbook/finance/expenses/#internet"
+      ],
+      "retrieved_pages": [
+        "finance/expenses.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 24.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/expenses.md#61",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md#16",
+        "finance/expenses.md#47",
+        "finance/expenses.md#60",
+        "finance/expenses.md#40"
+      ],
+      "cited_ids": [
+        "finance/expenses.md#61",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md#16",
+        "finance/expenses.md#60"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q072",
+      "type": "tricky",
+      "topic": "Expenses and travel",
+      "question": "Going on a trip the customer is paying for. What's the fixed daily meal budget?",
+      "expected_answer": "There is no single fixed amount. On billable sponsored travel, meals are reimbursed at the per diem (M&IE) rate for your destination unless the SoW says otherwise, and no receipts are required.",
+      "expected_pages": [
+        "finance/travel/sponsored.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, there is a fixed daily meal budget for billable travel paid by the customer. The per diem rate covers meals, drinks, tax, tip, and incidentals (like baggage or hotel staff). Receipts are not required for reimbursement using these rates.",
+      "cited_pages": [
+        "finance/travel/sponsored.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/travel/sponsored/#meals-and-incidental-expenses-mie"
+      ],
+      "retrieved_pages": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/travel/sponsored.md",
+        "finance/expenses.md",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 28.6,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/expenses.md#33",
+        "finance/expenses.md#32",
+        "finance/travel/sponsored.md#3",
+        "finance/expenses.md#65",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#21"
+      ],
+      "cited_ids": [
+        "finance/travel/sponsored.md#3"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q073",
+      "type": "tricky",
+      "topic": "Expenses and travel",
+      "question": "My 20-year-old daughter is coming along on my work trip. Is she covered by the company travel insurance?",
+      "expected_answer": "Yes. The Business Travel Accident policy's family coverage includes spouses, domestic partners and children under 26 when they travel with you.",
+      "expected_pages": [
+        "finance/travel/_index.md"
+      ],
+      "status": "answered",
+      "answer": "Yes. The travel insurance covers family members including children under 26 when traveling with you.",
+      "cited_pages": [
+        "finance/travel/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/finance/travel/#key-coverage-details",
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#business-travel-emergency-assistance--accident-policy"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+        "finance/travel/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md",
+        "finance/expenses.md",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 20.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md#29",
+        "finance/travel/_index.md#10",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#19",
+        "finance/expenses.md#39",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md#19"
+      ],
+      "cited_ids": [
+        "finance/travel/_index.md#10",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#19"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q074",
+      "type": "tricky",
+      "topic": "Time off and leave",
+      "question": "How many PTO days do we get per year?",
+      "expected_answer": "There is no fixed number: GitLab's Flexible PTO policy sets no specific annual limit, as long as you coordinate with your manager and have a coverage plan. GitLab recommends at least 25 days a year including two consecutive weeks, and more than 25 consecutive calendar days off needs special permission from your manager, PBP and the Absence Management team.",
+      "expected_pages": [
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "status": "answered",
+      "answer": "GitLab does not set a specific limit on the amount of PTO a team member can take per year. However, for time off exceeding 25 consecutive calendar days, special permission is required from your Manager, People Business Partner, and the Absence Management Team at leaves@gitlab.com.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md",
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/#vacation-money-vakantiegeld",
+        "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#overview"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [
+        "Flexible PTO"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 31.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md#9",
+        "people-group/time-off-and-absence/time-off-types.md#2",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md#17",
+        "people-group/time-off-and-absence/time-off-types.md#3",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md#22"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md#9",
+        "people-group/time-off-and-absence/time-off-types.md#2"
+      ],
+      "outcome": "wrong_answer",
+      "reason": "Answer is missing: Flexible PTO"
+    },
+    {
+      "id": "Q075",
+      "type": "tricky",
+      "topic": "Time off and leave",
+      "question": "Can I use my caregiver sick days to stretch my parental leave out a bit longer?",
+      "expected_answer": "Generally no: you can't extend paid parental leave with Caregiver Sick Time unless you have a family member with a serious health condition. If you need more time after parental leave, use Flexible PTO with your manager's agreement (double the notice) and log it in Workday as Paid Time Off.",
+      "expected_pages": [
+        "people-group/time-off-and-absence/leave-types.md"
+      ],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-group/time-off-and-absence/leave-types.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "total-rewards/benefits/general-and-entity-benefits/pty-benefits-new-zealand.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": false,
+      "missing_facts": [
+        "serious health condition"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 11.4,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/time-off-and-absence/leave-types.md#21",
+        "people-group/time-off-and-absence/time-off-types.md#25",
+        "people-group/time-off-and-absence/time-off-types.md#26",
+        "people-group/time-off-and-absence/time-off-types.md#22",
+        "total-rewards/benefits/general-and-entity-benefits/pty-benefits-new-zealand.md#10"
+      ],
+      "cited_ids": [],
+      "outcome": "wrongly_refused",
+      "reason": "Found the page but said it wasn't covered"
+    },
+    {
+      "id": "Q076",
+      "type": "tricky",
+      "topic": "Time off and leave",
+      "question": "I'm in New York and pregnant. Can I use NY Paid Family Leave for some time off before the baby comes?",
+      "expected_answer": "No. Expectant mothers can't take NY Paid Family Leave for their own pregnancy: PFL for a birth begins after the birth and isn't available for prenatal conditions. It can be used during the first 12 months after the birth.",
+      "expected_pages": [
+        "people-policies/leave-of-absence/us.md"
+      ],
+      "status": "answered",
+      "answer": "No. You cannot use New York Paid Family Leave (NYPFL) for prenatal conditions or your own pregnancy. NYPFL is only available after the birth of a child, adoption, or fostering of a child.",
+      "cited_pages": [
+        "people-policies/leave-of-absence/us.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/#new-york-paid-family-leave-nypfl"
+      ],
+      "retrieved_pages": [
+        "people-policies/leave-of-absence/us.md",
+        "people-policies/leave-of-absence/us.md",
+        "people-policies/leave-of-absence/us.md",
+        "people-policies/leave-of-absence/us.md",
+        "people-policies/leave-of-absence/us.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 26.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-policies/leave-of-absence/us.md#27",
+        "people-policies/leave-of-absence/us.md#28",
+        "people-policies/leave-of-absence/us.md#33",
+        "people-policies/leave-of-absence/us.md#31",
+        "people-policies/leave-of-absence/us.md#29"
+      ],
+      "cited_ids": [
+        "people-policies/leave-of-absence/us.md#27"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q077",
+      "type": "tricky",
+      "topic": "Benefits",
+      "question": "What's the monthly medical allowance for GitLab BV team members in Belgium?",
+      "expected_answer": "Belgium team members get a healthcare allowance of €70 gross per month, paid automatically through payroll (taxable, no documentation needed).",
+      "expected_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md"
+      ],
+      "status": "answered",
+      "answer": "Yes, GitLab BV (Belgium) team members receive a €70 gross monthly healthcare allowance. It is paid automatically via payroll, prorated for mid-month starts/terminations, and continues during sick leave or unpaid parental leave. No documentation is required.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium/#healthcare-allowance"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md",
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 23.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md#2",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md#4",
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md#12",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md#14",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md#10"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md#2"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q078",
+      "type": "tricky",
+      "topic": "Pay and incentives",
+      "question": "I live in Paris, which is way pricier than the rest of France. Do I get a cost-of-living adjustment on my salary?",
+      "expected_answer": "No. GitLab pays local market rates based on cost of labor, not cost of living, using country-specific Radford data; for non-US team members there is one country-wide range, so living in Paris doesn't change your range.",
+      "expected_pages": [
+        "total-rewards/compensation/_index.md"
+      ],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "total-rewards/compensation/_index.md",
+        "people-policies/france-sas/right-to-disconnect-charter.md",
+        "people-group/visas.md",
+        "people-policies/_index.md",
+        "people-policies/france-sas/right-to-disconnect-charter.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": false,
+      "missing_facts": [
+        "cost of labor"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 13.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/compensation/_index.md#19",
+        "people-policies/france-sas/right-to-disconnect-charter.md#23",
+        "people-group/visas.md#15",
+        "people-policies/_index.md#11",
+        "people-policies/france-sas/right-to-disconnect-charter.md#24"
+      ],
+      "cited_ids": [],
+      "outcome": "wrongly_refused",
+      "reason": "Found the page but said it wasn't covered"
+    },
+    {
+      "id": "Q079",
+      "type": "tricky",
+      "topic": "Joining and leaving",
+      "question": "Is the probation period 3 months for everyone at GitLab?",
+      "expected_answer": "No. Probation depends on location: some team members have a probationary period between 1 and 9 months, depending on the country, and some locations have none.",
+      "expected_pages": [
+        "people-group/contracts-probation-periods.md"
+      ],
+      "status": "answered",
+      "answer": "No, the probation period is not 3 months for everyone. It varies by location and contract type, ranging from 1 to 9 months. Common practice is to use the maximum allowable probationary period permitted in each country.",
+      "cited_pages": [
+        "people-group/contracts-probation-periods.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/contracts-probation-periods/#probation-period"
+      ],
+      "retrieved_pages": [
+        "people-group/contracts-probation-periods.md",
+        "people-group/contracts-probation-periods.md",
+        "people-group/contracts-probation-periods.md",
+        "people-group/contracts-probation-periods.md",
+        "people-group/contracts-probation-periods.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 23.4,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/contracts-probation-periods.md#14",
+        "people-group/contracts-probation-periods.md#16",
+        "people-group/contracts-probation-periods.md#17",
+        "people-group/contracts-probation-periods.md#15",
+        "people-group/contracts-probation-periods.md#27"
+      ],
+      "cited_ids": [
+        "people-group/contracts-probation-periods.md#14"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q080",
+      "type": "tricky",
+      "topic": "Conduct and policies",
+      "question": "I'm based in Ireland and not happy with how my bullying complaint investigation turned out. How long do I have to appeal?",
+      "expected_answer": "In Ireland, either party can appeal the investigation findings in writing within 5 working days of the company's decision, giving reasons; the appeal does not reinvestigate the complaint.",
+      "expected_pages": [
+        "people-group/anti-harassment.md"
+      ],
+      "status": "answered",
+      "answer": "You have 5 working days to appeal the findings of an investigation under the formal procedure in Ireland.",
+      "cited_pages": [
+        "people-group/anti-harassment.md",
+        "people-group/anti-harassment.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/people-group/anti-harassment/#gitlab-ireland-ltd",
+        "https://handbook.gitlab.com/handbook/people-group/anti-harassment/#gitlab-ireland-ltd"
+      ],
+      "retrieved_pages": [
+        "people-group/anti-harassment.md",
+        "people-group/anti-harassment.md",
+        "people-group/anti-harassment.md",
+        "people-group/anti-harassment.md",
+        "people-group/anti-harassment.md"
+      ],
+      "search_found_page": true,
+      "cited_right_page": true,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 20.1,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/anti-harassment.md#41",
+        "people-group/anti-harassment.md#35",
+        "people-group/anti-harassment.md#38",
+        "people-group/anti-harassment.md#40",
+        "people-group/anti-harassment.md#36"
+      ],
+      "cited_ids": [
+        "people-group/anti-harassment.md#41",
+        "people-group/anti-harassment.md#38"
+      ],
+      "outcome": "correct",
+      "reason": ""
+    },
+    {
+      "id": "Q081",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "What time does the office cafeteria close?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-group/relocation.md",
+        "finance/expenses.md",
+        "people-group/offboarding/_index.md",
+        "people-group/general-onboarding/tanewki-tips.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 10.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/relocation.md#12",
+        "finance/expenses.md#66",
+        "people-group/offboarding/_index.md#13",
+        "people-group/general-onboarding/tanewki-tips.md#22",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands.md#21"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q082",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "How do I book a meeting room for Thursday?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "people-group/general-onboarding/_index.md",
+        "finance/growth-and-development/cfo-shadow-program.md",
+        "finance/travel/sponsored.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 11.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/expenses.md#26",
+        "finance/expenses.md#27",
+        "people-group/general-onboarding/_index.md#3",
+        "finance/growth-and-development/cfo-shadow-program.md#16",
+        "finance/travel/sponsored.md#2"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q083",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "Where am I allowed to take a smoking break?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-group/visas.md",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "people-group/general-onboarding/tanewki-tips.md",
+        "people-group/general-onboarding/tanewki-tips.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 13.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/visas.md#46",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md#23",
+        "people-group/time-off-and-absence/time-off-types.md#34",
+        "people-group/general-onboarding/tanewki-tips.md#7",
+        "people-group/general-onboarding/tanewki-tips.md#22"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q084",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "When is the next fire drill?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-policies/_index.md",
+        "people-group/contracts-probation-periods.md",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md",
+        "people-group/promotions-transfers.md",
+        "total-rewards/compensation/_index.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 12.5,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-policies/_index.md#38",
+        "people-group/contracts-probation-periods.md#24",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#26",
+        "people-group/promotions-transfers.md#4",
+        "total-rewards/compensation/_index.md#13"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q085",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "Does the company have a softball team I can join?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md",
+        "total-rewards/incentives.md",
+        "people-group/offboarding/_index.md",
+        "people-group/general-onboarding/tanewki-tips.md",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 14.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md#26",
+        "total-rewards/incentives.md#46",
+        "people-group/offboarding/_index.md#34",
+        "people-group/general-onboarding/tanewki-tips.md#22",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#15"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q086",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "How do I file a bug report against the GitLab product?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "finance/growth-and-development/finbt-mentorship.md",
+        "people-policies/india-ltd/india-sexual-harassment-policy.md",
+        "people-policies/india-ltd/india-sexual-harassment-policy.md",
+        "people-policies/inc-usa.md",
+        "people-policies/india-ltd/india-eop-policy.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 13.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/growth-and-development/finbt-mentorship.md#13",
+        "people-policies/india-ltd/india-sexual-harassment-policy.md#15",
+        "people-policies/india-ltd/india-sexual-harassment-policy.md#16",
+        "people-policies/inc-usa.md#5",
+        "people-policies/india-ltd/india-eop-policy.md#13"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q087",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "How do I get a replacement security badge?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "finance/expenses.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "total-rewards/benefits/general-and-entity-benefits/pty-benefits-new-zealand.md",
+        "people-group/time-off-and-absence/time-off-types.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 11.1,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/expenses.md#55",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md#9",
+        "people-group/time-off-and-absence/time-off-types.md#32",
+        "total-rewards/benefits/general-and-entity-benefits/pty-benefits-new-zealand.md#7",
+        "people-group/time-off-and-absence/time-off-types.md#43"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q088",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "What's the guest Wi-Fi password?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-policies/_index.md",
+        "people-group/offboarding/faq.md",
+        "people-group/offboarding/offboarding_standards.md",
+        "people-policies/leave-of-absence/us.md",
+        "finance/travel/_index.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 14.7,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-policies/_index.md#21",
+        "people-group/offboarding/faq.md#7",
+        "people-group/offboarding/offboarding_standards.md#8",
+        "people-policies/leave-of-absence/us.md#35",
+        "finance/travel/_index.md#14"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q089",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "Can I bring my dog into the office?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-group/general-onboarding/onboarding-buddies.md",
+        "people-group/acceptable-use-policy.md",
+        "people-group/acceptable-use-policy.md",
+        "finance/expenses.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 14.3,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/general-onboarding/onboarding-buddies.md#10",
+        "people-group/acceptable-use-policy.md#16",
+        "people-group/acceptable-use-policy.md#17",
+        "finance/expenses.md#67",
+        "finance/expenses.md#66"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q090",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "What date is this year's holiday party?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-group/time-off-and-absence/time-off-types.md",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md",
+        "people-group/time-off-and-absence/time-off-types.md",
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 14.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-group/time-off-and-absence/time-off-types.md#11",
+        "total-rewards/benefits/general-and-entity-benefits/remote-com.md#13",
+        "people-group/time-off-and-absence/time-off-types.md#7",
+        "total-rewards/benefits/general-and-entity-benefits/france-sas.md#5",
+        "total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium.md#9"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q091",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "How do I reserve a parking space at the office?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "finance/expenses.md",
+        "people-group/general-onboarding/tanewki-tips.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 15.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/expenses.md#48",
+        "finance/expenses.md#47",
+        "finance/expenses.md#37",
+        "people-group/general-onboarding/tanewki-tips.md#18",
+        "finance/expenses.md#46"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q092",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "How do I nominate a colleague for employee of the year?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "total-rewards/incentives.md",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+        "people-policies/_index.md",
+        "people-group/anti-harassment.md",
+        "people-group/anti-harassment.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 15.0,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/incentives.md#13",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md#22",
+        "people-policies/_index.md#26",
+        "people-group/anti-harassment.md#19",
+        "people-group/anti-harassment.md#34"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q093",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "Is there a nurse on site if I feel unwell at work?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-policies/inc-usa.md",
+        "finance/travel/sponsored.md",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md",
+        "finance/travel/_index.md",
+        "people-group/time-off-and-absence/time-away-philosophy.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 10.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-policies/inc-usa.md#37",
+        "finance/travel/sponsored.md#1",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#32",
+        "finance/travel/_index.md#2",
+        "people-group/time-off-and-absence/time-away-philosophy.md#3"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q094",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "What's the shuttle bus schedule from the train station?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "finance/expenses.md",
+        "people-policies/france-sas/remote-work-charter.md",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md",
+        "people-policies/india-ltd/india-eop-policy.md",
+        "people-policies/france-sas/right-to-disconnect-charter.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 12.1,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "finance/expenses.md#55",
+        "people-policies/france-sas/remote-work-charter.md#34",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#21",
+        "people-policies/india-ltd/india-eop-policy.md#11",
+        "people-policies/france-sas/right-to-disconnect-charter.md#34"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q095",
+      "type": "tricky",
+      "topic": "Benefits",
+      "question": "Does the company pay my kids' school fees?",
+      "expected_answer": "Not in general: there is no company-wide school-fee benefit. In the UAE, the Child Education Allowance covers primary, preparatory and secondary school for up to 3 children aged 18 and under; school invoices go to total-rewards@gitlab.com.",
+      "expected_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md"
+      ],
+      "status": "answered",
+      "answer": "No, GitLab does not pay your kids' school fees. The handbook states that private medical insurance covers dependents up to age 21 if they are enrolled in school, but it does not mention reimbursement for school fees.",
+      "cited_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md"
+      ],
+      "citations": [
+        "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#private-medical-insurance"
+      ],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md",
+        "people-group/visas.md",
+        "finance/expenses.md",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md",
+        "people-group/visas.md"
+      ],
+      "search_found_page": false,
+      "cited_right_page": false,
+      "missing_facts": [
+        "Child Education Allowance",
+        "UAE"
+      ],
+      "forbidden_facts": [],
+      "model_seconds": 28.6,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md#2",
+        "people-group/visas.md#27",
+        "finance/expenses.md#70",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#5",
+        "people-group/visas.md#2"
+      ],
+      "cited_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md#2"
+      ],
+      "outcome": "wrong_answer",
+      "reason": "Search didn't find the page; answered from the wrong one"
+    },
+    {
+      "id": "Q096",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "How much is the annual uniform allowance?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+        "total-rewards/benefits/general-and-entity-benefits/singapore-pte-ltd.md",
+        "people-policies/leave-of-absence/us.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 16.8,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md#28",
+        "total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md#13",
+        "total-rewards/benefits/general-and-entity-benefits/global-expansion.md#26",
+        "total-rewards/benefits/general-and-entity-benefits/singapore-pte-ltd.md#12",
+        "people-policies/leave-of-absence/us.md#36"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q097",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "How do I register a visitor who's coming to see me?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md",
+        "total-rewards/benefits/modern-health.md",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md",
+        "total-rewards/incentives.md",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 12.9,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md#10",
+        "total-rewards/benefits/modern-health.md#4",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md#8",
+        "total-rewards/incentives.md#54",
+        "total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md#26"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q098",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "Is there a carpool program I can sign up for?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md",
+        "people-group/celebrations.md",
+        "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits.md",
+        "finance/growth-and-development/mentorship.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 14.7,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#8",
+        "total-rewards/benefits/general-and-entity-benefits/_index.md#7",
+        "people-group/celebrations.md#9",
+        "total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits.md#4",
+        "finance/growth-and-development/mentorship.md#4"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q099",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "Is there a gym at headquarters?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "total-rewards/benefits/parental-leave-toolkit.md",
+        "people-group/time-off-and-absence/time-away-philosophy.md",
+        "finance/expenses.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 151.7,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "total-rewards/benefits/parental-leave-toolkit.md#5",
+        "people-group/time-off-and-absence/time-away-philosophy.md#2",
+        "finance/expenses.md#46"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    },
+    {
+      "id": "Q100",
+      "type": "not_covered",
+      "topic": "Office and facilities",
+      "question": "Who staffs the reception desk on weekends?",
+      "expected_answer": "Not in the handbook.",
+      "expected_pages": [],
+      "status": "not_in_handbook",
+      "answer": "Not in the handbook.",
+      "cited_pages": [],
+      "citations": [],
+      "retrieved_pages": [
+        "people-policies/_index.md",
+        "total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia.md",
+        "finance/expenses.md",
+        "finance/growth-and-development/cfo-shadow-program.md",
+        "people-group/celebrations.md"
+      ],
+      "search_found_page": null,
+      "cited_right_page": null,
+      "missing_facts": [],
+      "forbidden_facts": [],
+      "model_seconds": 141.2,
+      "error": "",
+      "setup": "v2",
+      "search_terms": [],
+      "retrieved_ids": [
+        "people-policies/_index.md#21",
+        "total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia.md#11",
+        "finance/expenses.md#56",
+        "finance/growth-and-development/cfo-shadow-program.md#9",
+        "people-group/celebrations.md#6"
+      ],
+      "cited_ids": [],
+      "outcome": "correct_refusal",
+      "reason": ""
+    }
+  ]
+}

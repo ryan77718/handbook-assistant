@@ -1,0 +1,105 @@
+/* The Scorecard screen. One question first: how often is it right, and where does it go wrong?
+   Grid: 12 x 85 + 11 x 12 = 1152. Every question (8 columns, 764px) beside why it missed and the
+   topics (4 columns, 376px). Tables and the runs list take the full width. */
+
+.run-pick .input { height: 36px; padding-right: 32px; }
+
+/* the headline strip: one container split by rules; the answer figure leads */
+.kpis { display: grid; grid-template-columns: 1.25fr 1fr 1fr 1fr; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-card); margin-bottom: var(--gap); }
+.kpi { padding: 20px var(--card-pad); min-width: 0; }
+.kpi + .kpi { border-left: 1px solid var(--border); }
+.kpi-label { color: var(--muted); }
+.kpi-value { margin-top: 8px; font-size: var(--fs-kpi); line-height: 1.15; font-weight: 500; letter-spacing: -0.01em; }
+.kpi.lead .kpi-value { font-size: var(--fs-lead); }
+.kpi-value .unit { font-size: 0.55em; color: var(--muted); font-weight: 400; margin-left: 2px; }
+.kpi-value.bad { color: var(--negative); }
+.kpi-sub { margin-top: 6px; color: var(--muted); font-size: var(--fs-small); }
+
+/* every question as one square */
+.units { display: grid; gap: 18px; align-content: start; }
+.unit-row { display: grid; grid-template-columns: 156px minmax(0, 1fr); gap: 12px; align-items: start; }
+.unit-row .label { color: var(--muted); font-size: var(--fs-small); line-height: 18px; }
+.unit-row .label b { display: block; color: var(--text); font-size: var(--fs-body); font-weight: 500; }
+/* rows of ten, so the count can be read off the grid */
+.cells { display: grid; grid-template-columns: repeat(10, 22px); gap: 4px; }
+.cell { width: 22px; height: 22px; padding: 0; border: 0; border-radius: 3px; background: var(--cite); cursor: pointer; transition: transform var(--t-press) var(--ease-out); }
+.cell:hover { transform: scale(1.15); }
+.cell[data-o="wrongly_refused"] { background: #c9c9c9; }
+.cell[data-o="wrong_answer"], .cell[data-o="made_up"] { background: var(--negative); }
+.cell[data-o="error"] { background: repeating-linear-gradient(135deg, #c9c9c9 0 2px, transparent 2px 4px); box-shadow: inset 0 0 0 1px #c9c9c9; } /* taste-skill-ignore: a hatch is a mark, not a decorative gradient */
+.cell[aria-pressed="true"] { outline: 2px solid var(--text); outline-offset: 2px; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--muted); font-size: var(--fs-small); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 10px; height: 10px; border-radius: 2px; background: var(--cite); }
+.legend i[data-o="wrongly_refused"] { background: #c9c9c9; }
+.legend i[data-o="confident_wrong"] { background: var(--negative); }
+
+.units-wrap { display: grid; grid-template-columns: 440px minmax(0, 1fr); gap: 28px; }
+.picked { padding-left: 28px; border-left: 1px solid var(--rule); display: grid; gap: 10px; align-content: start; }
+.picked .q { font-weight: 600; font-size: 15px; line-height: 22px; }
+.picked .line { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; color: var(--muted); font-size: var(--fs-small); }
+.picked dl { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 6px 12px; }
+.picked dt { color: var(--muted); }
+.picked dd { min-width: 0; overflow-wrap: anywhere; }
+.picked dd a { color: var(--cite); }
+
+/* why it missed: a ranked list with a thin bar under each label, top item in ink */
+.reasons { display: grid; }
+.reasons li { padding: 9px 0; }
+.reasons li + li { border-top: 1px solid var(--rule); }
+.reasons .top { display: flex; justify-content: space-between; gap: 12px; }
+.reasons .note { margin-top: 2px; color: var(--muted); font-size: var(--fs-small); line-height: 18px; }
+.reasons .bar { margin-top: 6px; height: 2px; background: #bdbdbd; }
+.reasons li:first-child .bar { background: var(--text); }
+
+.topics td.n, .topics th.n { width: 72px; }
+
+/* the two halves of this row share a bottom edge; only the download action is pinned to the foot */
+.fill { align-self: stretch; display: grid; }
+.fill > .panel { display: flex; flex-direction: column; }
+.panel-foot { margin-top: auto; padding-top: 16px; }
+.panel-foot .text-btn { color: var(--text); }
+
+/* misses */
+.filters { display: inline-flex; padding: 2px; border-radius: 8px; background: var(--raised); }
+.filters button { height: 28px; padding: 0 10px; border: 0; border-radius: 6px; background: transparent; color: var(--muted); cursor: pointer; white-space: nowrap; }
+.filters button[aria-pressed="true"] { background: var(--surface); color: var(--text); }
+.misses td { line-height: 20px; }
+.misses .qcell { width: 27%; }
+.misses .out { width: 1%; white-space: nowrap; }
+.misses .why { width: 17%; }
+.misses .said, .misses .exp { width: 24%; color: var(--text); }
+.misses .clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.misses .why { color: var(--muted); }
+.misses tr.flash td { background: var(--active); }
+
+.runs td.n, .runs th.n { width: 120px; }
+.delta-good { color: var(--positive); } .delta-bad { color: var(--negative); } .delta-flat { color: var(--muted); }
+
+.empty-box { padding: 16px; border: 1px dashed var(--control); border-radius: var(--radius-control); color: var(--muted); }
+.empty-box code { font-family: "Cascadia Mono", Consolas, monospace; font-size: 13px; color: var(--text); }
+
+.site-foot { padding: 8px 0 40px; color: var(--muted); font-size: var(--fs-small); line-height: 18px; }
+.site-foot a { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
+
+@media (max-width: 860px) {
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kpi + .kpi { border-left: 0; }
+  .kpi:nth-child(n + 3) { border-top: 1px solid var(--border); }
+  .kpi:nth-child(2n) { border-left: 1px solid var(--border); }
+  .unit-row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .units-wrap { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .picked { padding-left: 0; border-left: 0; padding-top: 16px; border-top: 1px solid var(--rule); }
+}
+@media (max-width: 640px) {
+  /* tables become two-line lists */
+  .misses thead { display: none; }
+  .misses tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  .misses td { display: block; padding: 0; border: 0; width: auto !important; }
+  .misses td.qcell { grid-column: 1; }
+  .misses td.out { grid-column: 2; grid-row: 1; }
+  .misses td.why, .misses td.said, .misses td.exp { grid-column: 1 / -1; font-size: 13px; }
+  .misses td.said::before { content: "It said: "; color: var(--muted); }
+  .misses td.exp::before { content: "Expected: "; color: var(--muted); }
+  .filters { display: flex; overflow-x: auto; max-width: 100%; }
+}
