@@ -1,4 +1,4 @@
-# The handbook text is downloaded on this PC, not kept in the repo (see CLAUDE.md).
+# The handbook text is downloaded on this PC, not kept in the repo (see "Credit and licence" in README.md).
 data/
 .venv/
 __pycache__/
